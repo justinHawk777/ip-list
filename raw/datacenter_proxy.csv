@@ -3,7 +3,6 @@ Prefix,ASN,AddressType,Country,RIPEName
 23.141.204.0/24,174,datacenter_proxy,US,"COGENT-174 - Cogent Communications, LLC"
 23.148.92.0/24,174,datacenter_proxy,US,"COGENT-174 - Cogent Communications, LLC"
 38.246.247.0/24,174,datacenter_proxy,US,"COGENT-174 - Cogent Communications, LLC"
-151.242.110.0/24,973,datacenter_proxy,US,REVIVE-IT-NETWORK - Revive IT Solutions LLC
 45.59.128.0/24,976,datacenter_proxy,US,CORENET - CoreNET Inc.
 103.91.219.0/24,976,datacenter_proxy,US,CORENET - CoreNET Inc.
 103.118.40.0/24,976,datacenter_proxy,US,CORENET - CoreNET Inc.
@@ -146,12 +145,13 @@ Prefix,ASN,AddressType,Country,RIPEName
 189.24.114.0/24,979,datacenter_proxy,US,NETLAB-SDN - NetLab Global
 189.24.115.0/24,979,datacenter_proxy,US,NETLAB-SDN - NetLab Global
 206.223.84.0/24,979,datacenter_proxy,US,NETLAB-SDN - NetLab Global
-66.207.176.0/22,996,datacenter_proxy,US,JY-MOBILE-COMMUNICATIONS - JY Mobile Communications
-66.207.184.0/22,996,datacenter_proxy,US,JY-MOBILE-COMMUNICATIONS - JY Mobile Communications
 63.92.64.0/21,998,datacenter_proxy,US,HYPESTATUS - HypeStatus Inc
 104.254.188.0/22,998,datacenter_proxy,US,HYPESTATUS - HypeStatus Inc
 205.186.122.0/23,998,datacenter_proxy,US,HYPESTATUS - HypeStatus Inc
 151.242.92.0/24,1004,datacenter_proxy,US,AMBYRE - Ambyre LLC
+66.207.176.0/22,996,datacenter_proxy,US,JY-MOBILE-COMMUNICATIONS - JY Mobile Communications
+66.207.184.0/22,996,datacenter_proxy,US,JY-MOBILE-COMMUNICATIONS - JY Mobile Communications
+151.242.110.0/24,973,datacenter_proxy,US,REVIVE-IT-NETWORK - Revive IT Solutions LLC
 23.236.68.0/24,1054,datacenter_proxy,US,ZONT-LLC - Zont LLC
 23.236.71.0/24,1054,datacenter_proxy,US,ZONT-LLC - Zont LLC
 23.236.72.0/24,1054,datacenter_proxy,US,ZONT-LLC - Zont LLC
@@ -3940,6 +3940,7 @@ Prefix,ASN,AddressType,Country,RIPEName
 201.4.21.0/24,21840,datacenter_proxy,US,NET3 - WiredISP Inc.
 201.50.23.0/24,21840,datacenter_proxy,US,NET3 - WiredISP Inc.
 213.220.39.0/24,21840,datacenter_proxy,US,NET3 - WiredISP Inc.
+162.213.25.0/24,21887,datacenter_proxy,CA,FIBER-LOGIC - Fiber Logic Inc.
 2.27.161.0/24,21859,datacenter_proxy,US,ZEN-ECN - Zenlayer Inc
 31.57.228.0/24,21859,datacenter_proxy,US,ZEN-ECN - Zenlayer Inc
 31.99.202.0/24,21859,datacenter_proxy,US,ZEN-ECN - Zenlayer Inc
@@ -4111,7 +4112,6 @@ Prefix,ASN,AddressType,Country,RIPEName
 216.132.101.0/24,21859,datacenter_proxy,US,ZEN-ECN - Zenlayer Inc
 216.133.151.0/24,21859,datacenter_proxy,US,ZEN-ECN - Zenlayer Inc
 216.247.99.0/24,21859,datacenter_proxy,US,ZEN-ECN - Zenlayer Inc
-162.213.25.0/24,21887,datacenter_proxy,CA,FIBER-LOGIC - Fiber Logic Inc.
 23.27.160.0/24,23338,datacenter_proxy,US,ASN-DCS-01 - DCS Pacific Star LLC
 156.232.2.0/23,23338,datacenter_proxy,US,ASN-DCS-01 - DCS Pacific Star LLC
 31.14.9.0/24,23470,datacenter_proxy,US,RELIABLESITE - ReliableSite.Net LLC
@@ -4217,12 +4217,12 @@ Prefix,ASN,AddressType,Country,RIPEName
 213.108.0.0/24,26548,datacenter_proxy,US,PUREVOLTAGE-INC - PureVoltage Hosting Inc.
 217.145.224.0/24,26548,datacenter_proxy,US,PUREVOLTAGE-INC - PureVoltage Hosting Inc.
 2.26.211.0/24,26639,datacenter_proxy,US,"ACEDATACENTERS - Ace Data Centers II, L.L.C."
-2.26.212.0/24,26643,datacenter_proxy,US,"ACEDATACENTERS - Ace Data Centers II, L.L.C."
 103.24.154.0/24,26658,datacenter_proxy,US,HENGTONG-IDC-LLC - HT
 103.199.244.0/24,26658,datacenter_proxy,US,HENGTONG-IDC-LLC - HT
 103.199.245.0/24,26658,datacenter_proxy,US,HENGTONG-IDC-LLC - HT
 103.199.246.0/24,26658,datacenter_proxy,US,HENGTONG-IDC-LLC - HT
 103.199.247.0/24,26658,datacenter_proxy,US,HENGTONG-IDC-LLC - HT
+2.26.212.0/24,26643,datacenter_proxy,US,"ACEDATACENTERS - Ace Data Centers II, L.L.C."
 193.142.242.0/24,27176,datacenter_proxy,US,DATAWAGON - DataWagon LLC
 193.142.249.0/24,27176,datacenter_proxy,US,DATAWAGON - DataWagon LLC
 193.192.1.0/24,27176,datacenter_proxy,US,DATAWAGON - DataWagon LLC
@@ -5996,6 +5996,7 @@ Prefix,ASN,AddressType,Country,RIPEName
 196.247.161.0/24,41564,datacenter_proxy,GB,AS41564 Orion Network Limited
 166.1.160.0/24,41745,datacenter_proxy,RU,FORTIS-AS Ilia Baikov
 5.180.100.0/24,41813,datacenter_proxy,UA,ONLINETELECOM-AS LLC ONLINETELECOM
+86.62.19.0/24,42375,datacenter_proxy,SC,iNET-AS iNet Ltd
 145.14.136.0/21,42366,datacenter_proxy,DE,TERRATRANSIT-AS TerraTransit AG
 145.14.136.0/22,42366,datacenter_proxy,DE,TERRATRANSIT-AS TerraTransit AG
 145.14.136.0/24,42366,datacenter_proxy,DE,TERRATRANSIT-AS TerraTransit AG
@@ -6028,7 +6029,6 @@ Prefix,ASN,AddressType,Country,RIPEName
 185.208.237.0/24,42366,datacenter_proxy,DE,TERRATRANSIT-AS TerraTransit AG
 185.208.238.0/24,42366,datacenter_proxy,DE,TERRATRANSIT-AS TerraTransit AG
 185.208.239.0/24,42366,datacenter_proxy,DE,TERRATRANSIT-AS TerraTransit AG
-86.62.19.0/24,42375,datacenter_proxy,SC,iNET-AS iNet Ltd
 2.26.36.0/22,42831,datacenter_proxy,GB,UKSERVERS-AS UK Dedicated Servers Limited
 2.26.44.0/22,42831,datacenter_proxy,GB,UKSERVERS-AS UK Dedicated Servers Limited
 2.58.86.0/24,42831,datacenter_proxy,GB,UKSERVERS-AS UK Dedicated Servers Limited
@@ -8880,69 +8880,6 @@ Prefix,ASN,AddressType,Country,RIPEName
 61.91.128.0/24,54994,datacenter_proxy,CA,ML-1432-54994 - Meteverse Limited.
 67.220.180.0/24,55081,datacenter_proxy,US,24SHELLS - 24 SHELLS
 192.119.15.0/24,55081,datacenter_proxy,US,24SHELLS - 24 SHELLS
-122.8.1.0/24,55361,datacenter_proxy,HK,LUCKYTONE-NET-HK - Lucky Tone Communications Ltd.
-122.8.2.0/24,55361,datacenter_proxy,HK,LUCKYTONE-NET-HK - Lucky Tone Communications Ltd.
-122.8.3.0/24,55361,datacenter_proxy,HK,LUCKYTONE-NET-HK - Lucky Tone Communications Ltd.
-122.8.4.0/24,55361,datacenter_proxy,HK,LUCKYTONE-NET-HK - Lucky Tone Communications Ltd.
-122.8.5.0/24,55361,datacenter_proxy,HK,LUCKYTONE-NET-HK - Lucky Tone Communications Ltd.
-122.8.6.0/24,55361,datacenter_proxy,HK,LUCKYTONE-NET-HK - Lucky Tone Communications Ltd.
-122.8.7.0/24,55361,datacenter_proxy,HK,LUCKYTONE-NET-HK - Lucky Tone Communications Ltd.
-122.8.10.0/24,55361,datacenter_proxy,HK,LUCKYTONE-NET-HK - Lucky Tone Communications Ltd.
-122.8.11.0/24,55361,datacenter_proxy,HK,LUCKYTONE-NET-HK - Lucky Tone Communications Ltd.
-122.8.12.0/24,55361,datacenter_proxy,HK,LUCKYTONE-NET-HK - Lucky Tone Communications Ltd.
-122.8.13.0/24,55361,datacenter_proxy,HK,LUCKYTONE-NET-HK - Lucky Tone Communications Ltd.
-122.8.14.0/24,55361,datacenter_proxy,HK,LUCKYTONE-NET-HK - Lucky Tone Communications Ltd.
-122.8.15.0/24,55361,datacenter_proxy,HK,LUCKYTONE-NET-HK - Lucky Tone Communications Ltd.
-122.8.16.0/24,55361,datacenter_proxy,HK,LUCKYTONE-NET-HK - Lucky Tone Communications Ltd.
-122.8.17.0/24,55361,datacenter_proxy,HK,LUCKYTONE-NET-HK - Lucky Tone Communications Ltd.
-122.8.56.0/24,55361,datacenter_proxy,HK,LUCKYTONE-NET-HK - Lucky Tone Communications Ltd.
-122.8.62.0/24,55361,datacenter_proxy,HK,LUCKYTONE-NET-HK - Lucky Tone Communications Ltd.
-122.8.82.0/24,55361,datacenter_proxy,HK,LUCKYTONE-NET-HK - Lucky Tone Communications Ltd.
-122.8.83.0/24,55361,datacenter_proxy,HK,LUCKYTONE-NET-HK - Lucky Tone Communications Ltd.
-122.8.84.0/24,55361,datacenter_proxy,HK,LUCKYTONE-NET-HK - Lucky Tone Communications Ltd.
-122.8.85.0/24,55361,datacenter_proxy,HK,LUCKYTONE-NET-HK - Lucky Tone Communications Ltd.
-122.8.86.0/24,55361,datacenter_proxy,HK,LUCKYTONE-NET-HK - Lucky Tone Communications Ltd.
-122.8.87.0/24,55361,datacenter_proxy,HK,LUCKYTONE-NET-HK - Lucky Tone Communications Ltd.
-122.8.88.0/24,55361,datacenter_proxy,HK,LUCKYTONE-NET-HK - Lucky Tone Communications Ltd.
-122.8.89.0/24,55361,datacenter_proxy,HK,LUCKYTONE-NET-HK - Lucky Tone Communications Ltd.
-122.8.90.0/24,55361,datacenter_proxy,HK,LUCKYTONE-NET-HK - Lucky Tone Communications Ltd.
-122.8.91.0/24,55361,datacenter_proxy,HK,LUCKYTONE-NET-HK - Lucky Tone Communications Ltd.
-64.8.236.0/23,55470,datacenter_proxy,IN,CYFUTURE-AS-IN - Cyfuture India Pvt. Ltd.
-64.105.84.0/23,55470,datacenter_proxy,IN,CYFUTURE-AS-IN - Cyfuture India Pvt. Ltd.
-64.105.90.0/23,55470,datacenter_proxy,IN,CYFUTURE-AS-IN - Cyfuture India Pvt. Ltd.
-64.105.228.0/23,55470,datacenter_proxy,IN,CYFUTURE-AS-IN - Cyfuture India Pvt. Ltd.
-64.144.220.0/23,55470,datacenter_proxy,IN,CYFUTURE-AS-IN - Cyfuture India Pvt. Ltd.
-66.167.66.0/23,55470,datacenter_proxy,IN,CYFUTURE-AS-IN - Cyfuture India Pvt. Ltd.
-66.234.255.0/24,55470,datacenter_proxy,IN,CYFUTURE-AS-IN - Cyfuture India Pvt. Ltd.
-67.102.164.0/23,55470,datacenter_proxy,IN,CYFUTURE-AS-IN - Cyfuture India Pvt. Ltd.
-68.167.8.0/23,55470,datacenter_proxy,IN,CYFUTURE-AS-IN - Cyfuture India Pvt. Ltd.
-68.167.36.0/23,55470,datacenter_proxy,IN,CYFUTURE-AS-IN - Cyfuture India Pvt. Ltd.
-68.167.53.0/24,55470,datacenter_proxy,IN,CYFUTURE-AS-IN - Cyfuture India Pvt. Ltd.
-68.167.54.0/23,55470,datacenter_proxy,IN,CYFUTURE-AS-IN - Cyfuture India Pvt. Ltd.
-69.17.18.0/23,55470,datacenter_proxy,IN,CYFUTURE-AS-IN - Cyfuture India Pvt. Ltd.
-69.17.34.0/23,55470,datacenter_proxy,IN,CYFUTURE-AS-IN - Cyfuture India Pvt. Ltd.
-69.17.38.0/23,55470,datacenter_proxy,IN,CYFUTURE-AS-IN - Cyfuture India Pvt. Ltd.
-69.33.6.0/24,55470,datacenter_proxy,IN,CYFUTURE-AS-IN - Cyfuture India Pvt. Ltd.
-69.33.14.0/23,55470,datacenter_proxy,IN,CYFUTURE-AS-IN - Cyfuture India Pvt. Ltd.
-69.33.20.0/23,55470,datacenter_proxy,IN,CYFUTURE-AS-IN - Cyfuture India Pvt. Ltd.
-82.119.216.0/23,55470,datacenter_proxy,IN,CYFUTURE-AS-IN - Cyfuture India Pvt. Ltd.
-82.119.222.0/23,55470,datacenter_proxy,IN,CYFUTURE-AS-IN - Cyfuture India Pvt. Ltd.
-173.205.26.0/24,55470,datacenter_proxy,IN,CYFUTURE-AS-IN - Cyfuture India Pvt. Ltd.
-173.205.68.0/24,55470,datacenter_proxy,IN,CYFUTURE-AS-IN - Cyfuture India Pvt. Ltd.
-173.205.112.0/24,55470,datacenter_proxy,IN,CYFUTURE-AS-IN - Cyfuture India Pvt. Ltd.
-195.172.130.0/23,55470,datacenter_proxy,IN,CYFUTURE-AS-IN - Cyfuture India Pvt. Ltd.
-209.101.129.0/24,55470,datacenter_proxy,IN,CYFUTURE-AS-IN - Cyfuture India Pvt. Ltd.
-209.101.138.0/23,55470,datacenter_proxy,IN,CYFUTURE-AS-IN - Cyfuture India Pvt. Ltd.
-209.101.158.0/23,55470,datacenter_proxy,IN,CYFUTURE-AS-IN - Cyfuture India Pvt. Ltd.
-209.166.8.0/23,55470,datacenter_proxy,IN,CYFUTURE-AS-IN - Cyfuture India Pvt. Ltd.
-209.166.14.0/23,55470,datacenter_proxy,IN,CYFUTURE-AS-IN - Cyfuture India Pvt. Ltd.
-213.169.198.0/23,55470,datacenter_proxy,IN,CYFUTURE-AS-IN - Cyfuture India Pvt. Ltd.
-213.169.238.0/23,55470,datacenter_proxy,IN,CYFUTURE-AS-IN - Cyfuture India Pvt. Ltd.
-213.169.242.0/23,55470,datacenter_proxy,IN,CYFUTURE-AS-IN - Cyfuture India Pvt. Ltd.
-216.132.72.0/23,55470,datacenter_proxy,IN,CYFUTURE-AS-IN - Cyfuture India Pvt. Ltd.
-216.132.92.0/23,55470,datacenter_proxy,IN,CYFUTURE-AS-IN - Cyfuture India Pvt. Ltd.
-217.8.220.0/23,55470,datacenter_proxy,IN,CYFUTURE-AS-IN - Cyfuture India Pvt. Ltd.
-217.22.228.0/23,55470,datacenter_proxy,IN,CYFUTURE-AS-IN - Cyfuture India Pvt. Ltd.
 23.227.156.0/24,55286,datacenter_proxy,US,SERVER-MANIA - B2 Net Solutions Inc.
 23.227.157.0/24,55286,datacenter_proxy,US,SERVER-MANIA - B2 Net Solutions Inc.
 23.227.158.0/24,55286,datacenter_proxy,US,SERVER-MANIA - B2 Net Solutions Inc.
@@ -9518,6 +9455,69 @@ Prefix,ASN,AddressType,Country,RIPEName
 209.205.214.0/24,55286,datacenter_proxy,US,SERVER-MANIA - B2 Net Solutions Inc.
 209.205.215.0/24,55286,datacenter_proxy,US,SERVER-MANIA - B2 Net Solutions Inc.
 209.205.216.0/24,55286,datacenter_proxy,US,SERVER-MANIA - B2 Net Solutions Inc.
+122.8.1.0/24,55361,datacenter_proxy,HK,LUCKYTONE-NET-HK - Lucky Tone Communications Ltd.
+122.8.2.0/24,55361,datacenter_proxy,HK,LUCKYTONE-NET-HK - Lucky Tone Communications Ltd.
+122.8.3.0/24,55361,datacenter_proxy,HK,LUCKYTONE-NET-HK - Lucky Tone Communications Ltd.
+122.8.4.0/24,55361,datacenter_proxy,HK,LUCKYTONE-NET-HK - Lucky Tone Communications Ltd.
+122.8.5.0/24,55361,datacenter_proxy,HK,LUCKYTONE-NET-HK - Lucky Tone Communications Ltd.
+122.8.6.0/24,55361,datacenter_proxy,HK,LUCKYTONE-NET-HK - Lucky Tone Communications Ltd.
+122.8.7.0/24,55361,datacenter_proxy,HK,LUCKYTONE-NET-HK - Lucky Tone Communications Ltd.
+122.8.10.0/24,55361,datacenter_proxy,HK,LUCKYTONE-NET-HK - Lucky Tone Communications Ltd.
+122.8.11.0/24,55361,datacenter_proxy,HK,LUCKYTONE-NET-HK - Lucky Tone Communications Ltd.
+122.8.12.0/24,55361,datacenter_proxy,HK,LUCKYTONE-NET-HK - Lucky Tone Communications Ltd.
+122.8.13.0/24,55361,datacenter_proxy,HK,LUCKYTONE-NET-HK - Lucky Tone Communications Ltd.
+122.8.14.0/24,55361,datacenter_proxy,HK,LUCKYTONE-NET-HK - Lucky Tone Communications Ltd.
+122.8.15.0/24,55361,datacenter_proxy,HK,LUCKYTONE-NET-HK - Lucky Tone Communications Ltd.
+122.8.16.0/24,55361,datacenter_proxy,HK,LUCKYTONE-NET-HK - Lucky Tone Communications Ltd.
+122.8.17.0/24,55361,datacenter_proxy,HK,LUCKYTONE-NET-HK - Lucky Tone Communications Ltd.
+122.8.56.0/24,55361,datacenter_proxy,HK,LUCKYTONE-NET-HK - Lucky Tone Communications Ltd.
+122.8.62.0/24,55361,datacenter_proxy,HK,LUCKYTONE-NET-HK - Lucky Tone Communications Ltd.
+122.8.82.0/24,55361,datacenter_proxy,HK,LUCKYTONE-NET-HK - Lucky Tone Communications Ltd.
+122.8.83.0/24,55361,datacenter_proxy,HK,LUCKYTONE-NET-HK - Lucky Tone Communications Ltd.
+122.8.84.0/24,55361,datacenter_proxy,HK,LUCKYTONE-NET-HK - Lucky Tone Communications Ltd.
+122.8.85.0/24,55361,datacenter_proxy,HK,LUCKYTONE-NET-HK - Lucky Tone Communications Ltd.
+122.8.86.0/24,55361,datacenter_proxy,HK,LUCKYTONE-NET-HK - Lucky Tone Communications Ltd.
+122.8.87.0/24,55361,datacenter_proxy,HK,LUCKYTONE-NET-HK - Lucky Tone Communications Ltd.
+122.8.88.0/24,55361,datacenter_proxy,HK,LUCKYTONE-NET-HK - Lucky Tone Communications Ltd.
+122.8.89.0/24,55361,datacenter_proxy,HK,LUCKYTONE-NET-HK - Lucky Tone Communications Ltd.
+122.8.90.0/24,55361,datacenter_proxy,HK,LUCKYTONE-NET-HK - Lucky Tone Communications Ltd.
+122.8.91.0/24,55361,datacenter_proxy,HK,LUCKYTONE-NET-HK - Lucky Tone Communications Ltd.
+64.8.236.0/23,55470,datacenter_proxy,IN,CYFUTURE-AS-IN - Cyfuture India Pvt. Ltd.
+64.105.84.0/23,55470,datacenter_proxy,IN,CYFUTURE-AS-IN - Cyfuture India Pvt. Ltd.
+64.105.90.0/23,55470,datacenter_proxy,IN,CYFUTURE-AS-IN - Cyfuture India Pvt. Ltd.
+64.105.228.0/23,55470,datacenter_proxy,IN,CYFUTURE-AS-IN - Cyfuture India Pvt. Ltd.
+64.144.220.0/23,55470,datacenter_proxy,IN,CYFUTURE-AS-IN - Cyfuture India Pvt. Ltd.
+66.167.66.0/23,55470,datacenter_proxy,IN,CYFUTURE-AS-IN - Cyfuture India Pvt. Ltd.
+66.234.255.0/24,55470,datacenter_proxy,IN,CYFUTURE-AS-IN - Cyfuture India Pvt. Ltd.
+67.102.164.0/23,55470,datacenter_proxy,IN,CYFUTURE-AS-IN - Cyfuture India Pvt. Ltd.
+68.167.8.0/23,55470,datacenter_proxy,IN,CYFUTURE-AS-IN - Cyfuture India Pvt. Ltd.
+68.167.36.0/23,55470,datacenter_proxy,IN,CYFUTURE-AS-IN - Cyfuture India Pvt. Ltd.
+68.167.53.0/24,55470,datacenter_proxy,IN,CYFUTURE-AS-IN - Cyfuture India Pvt. Ltd.
+68.167.54.0/23,55470,datacenter_proxy,IN,CYFUTURE-AS-IN - Cyfuture India Pvt. Ltd.
+69.17.18.0/23,55470,datacenter_proxy,IN,CYFUTURE-AS-IN - Cyfuture India Pvt. Ltd.
+69.17.34.0/23,55470,datacenter_proxy,IN,CYFUTURE-AS-IN - Cyfuture India Pvt. Ltd.
+69.17.38.0/23,55470,datacenter_proxy,IN,CYFUTURE-AS-IN - Cyfuture India Pvt. Ltd.
+69.33.6.0/24,55470,datacenter_proxy,IN,CYFUTURE-AS-IN - Cyfuture India Pvt. Ltd.
+69.33.14.0/23,55470,datacenter_proxy,IN,CYFUTURE-AS-IN - Cyfuture India Pvt. Ltd.
+69.33.20.0/23,55470,datacenter_proxy,IN,CYFUTURE-AS-IN - Cyfuture India Pvt. Ltd.
+82.119.216.0/23,55470,datacenter_proxy,IN,CYFUTURE-AS-IN - Cyfuture India Pvt. Ltd.
+82.119.222.0/23,55470,datacenter_proxy,IN,CYFUTURE-AS-IN - Cyfuture India Pvt. Ltd.
+173.205.26.0/24,55470,datacenter_proxy,IN,CYFUTURE-AS-IN - Cyfuture India Pvt. Ltd.
+173.205.68.0/24,55470,datacenter_proxy,IN,CYFUTURE-AS-IN - Cyfuture India Pvt. Ltd.
+173.205.112.0/24,55470,datacenter_proxy,IN,CYFUTURE-AS-IN - Cyfuture India Pvt. Ltd.
+195.172.130.0/23,55470,datacenter_proxy,IN,CYFUTURE-AS-IN - Cyfuture India Pvt. Ltd.
+209.101.129.0/24,55470,datacenter_proxy,IN,CYFUTURE-AS-IN - Cyfuture India Pvt. Ltd.
+209.101.138.0/23,55470,datacenter_proxy,IN,CYFUTURE-AS-IN - Cyfuture India Pvt. Ltd.
+209.101.158.0/23,55470,datacenter_proxy,IN,CYFUTURE-AS-IN - Cyfuture India Pvt. Ltd.
+209.166.8.0/23,55470,datacenter_proxy,IN,CYFUTURE-AS-IN - Cyfuture India Pvt. Ltd.
+209.166.14.0/23,55470,datacenter_proxy,IN,CYFUTURE-AS-IN - Cyfuture India Pvt. Ltd.
+213.169.198.0/23,55470,datacenter_proxy,IN,CYFUTURE-AS-IN - Cyfuture India Pvt. Ltd.
+213.169.238.0/23,55470,datacenter_proxy,IN,CYFUTURE-AS-IN - Cyfuture India Pvt. Ltd.
+213.169.242.0/23,55470,datacenter_proxy,IN,CYFUTURE-AS-IN - Cyfuture India Pvt. Ltd.
+216.132.72.0/23,55470,datacenter_proxy,IN,CYFUTURE-AS-IN - Cyfuture India Pvt. Ltd.
+216.132.92.0/23,55470,datacenter_proxy,IN,CYFUTURE-AS-IN - Cyfuture India Pvt. Ltd.
+217.8.220.0/23,55470,datacenter_proxy,IN,CYFUTURE-AS-IN - Cyfuture India Pvt. Ltd.
+217.22.228.0/23,55470,datacenter_proxy,IN,CYFUTURE-AS-IN - Cyfuture India Pvt. Ltd.
 63.135.160.0/24,55720,datacenter_proxy,MY,GIGABIT-MY - Gigabit Hosting Sdn Bhd
 154.6.148.0/23,55720,datacenter_proxy,MY,GIGABIT-MY - Gigabit Hosting Sdn Bhd
 166.1.210.0/24,55720,datacenter_proxy,MY,GIGABIT-MY - Gigabit Hosting Sdn Bhd
@@ -11402,7 +11402,6 @@ Prefix,ASN,AddressType,Country,RIPEName
 209.33.170.0/24,63150,datacenter_proxy,US,BAGE - BAGE CLOUD LLC
 209.33.172.0/24,63150,datacenter_proxy,US,BAGE - BAGE CLOUD LLC
 157.254.168.0/24,63473,datacenter_proxy,US,"HOSTHATCH - HostHatch, LLC"
-103.176.112.0/23,63737,datacenter_proxy,VN,VIETSERVER-AS-VN - VIETSERVER SERVICES TECHNOLOGY COMPANY LIMITED
 45.9.48.0/22,63911,datacenter_proxy,US,"NETACTUATE-AS-AP - NetActuate, Inc"
 45.67.132.0/22,63911,datacenter_proxy,US,"NETACTUATE-AS-AP - NetActuate, Inc"
 62.32.34.0/24,63911,datacenter_proxy,US,"NETACTUATE-AS-AP - NetActuate, Inc"
@@ -11457,6 +11456,7 @@ Prefix,ASN,AddressType,Country,RIPEName
 103.147.171.0/24,63930,datacenter_proxy,SG,READYSERVER-SG - READY SERVER PTE LTD
 103.152.174.0/24,63930,datacenter_proxy,SG,READYSERVER-SG - READY SERVER PTE LTD
 103.166.154.0/24,63930,datacenter_proxy,SG,READYSERVER-SG - READY SERVER PTE LTD
+103.176.112.0/23,63737,datacenter_proxy,VN,VIETSERVER-AS-VN - VIETSERVER SERVICES TECHNOLOGY COMPANY LIMITED
 195.95.180.0/24,63997,datacenter_proxy,JP,"TSUKAERUNET - Tsukaeru.net, Web Hosting Company, Japan"
 38.98.98.0/24,64010,datacenter_proxy,SG,BASICBRIX-AS-AP - BasicBrix LLP
 38.98.113.0/24,64010,datacenter_proxy,SG,BASICBRIX-AS-AP - BasicBrix LLP
@@ -11945,14 +11945,14 @@ Prefix,ASN,AddressType,Country,RIPEName
 103.241.170.0/24,132925,datacenter_proxy,IN,IDEASTACK-AS-IN - Ideastack Solutions Private Limited
 193.254.244.0/24,133153,datacenter_proxy,HK,IPv4Superhub IPv4 Superhub Limited
 193.254.245.0/24,133153,datacenter_proxy,HK,IPv4Superhub IPv4 Superhub Limited
-149.30.168.0/24,133199,datacenter_proxy,HK,SONDERCLOUDLIMITED-AS-AP - SonderCloud Limited
-149.30.171.0/24,133199,datacenter_proxy,HK,SONDERCLOUDLIMITED-AS-AP - SonderCloud Limited
 82.21.215.0/24,133210,datacenter_proxy,SG,ENTECHNOLOGIES-AS-AP - EN Technologies Pte Ltd
 82.21.231.0/24,133210,datacenter_proxy,SG,ENTECHNOLOGIES-AS-AP - EN Technologies Pte Ltd
 82.22.229.0/24,133210,datacenter_proxy,SG,ENTECHNOLOGIES-AS-AP - EN Technologies Pte Ltd
 82.24.222.0/24,133210,datacenter_proxy,SG,ENTECHNOLOGIES-AS-AP - EN Technologies Pte Ltd
 82.26.228.0/24,133210,datacenter_proxy,SG,ENTECHNOLOGIES-AS-AP - EN Technologies Pte Ltd
 82.29.223.0/24,133210,datacenter_proxy,SG,ENTECHNOLOGIES-AS-AP - EN Technologies Pte Ltd
+149.30.168.0/24,133199,datacenter_proxy,HK,SONDERCLOUDLIMITED-AS-AP - SonderCloud Limited
+149.30.171.0/24,133199,datacenter_proxy,HK,SONDERCLOUDLIMITED-AS-AP - SonderCloud Limited
 31.57.68.0/24,133296,datacenter_proxy,IN,WEBWERKS-AS-IN - Web Werks India Pvt. Ltd.
 31.57.69.0/24,133296,datacenter_proxy,IN,WEBWERKS-AS-IN - Web Werks India Pvt. Ltd.
 31.57.70.0/24,133296,datacenter_proxy,IN,WEBWERKS-AS-IN - Web Werks India Pvt. Ltd.
@@ -12393,8 +12393,8 @@ Prefix,ASN,AddressType,Country,RIPEName
 85.189.100.0/24,138915,datacenter_proxy,HK,KAOPU-HK - Kaopu Cloud HK Limited
 149.104.112.0/24,138915,datacenter_proxy,HK,KAOPU-HK - Kaopu Cloud HK Limited
 103.213.250.0/24,138968,datacenter_proxy,JP,RAINBOWIDC-AS-AP - rainbow network limited
-103.101.191.0/24,138995,datacenter_proxy,HK,ANTBOX1-AS-AP - Antbox Networks Limited
 199.58.88.0/24,138997,datacenter_proxy,HK,EDCL-AS-AP - Eons Data Communications Limited
+103.101.191.0/24,138995,datacenter_proxy,HK,ANTBOX1-AS-AP - Antbox Networks Limited
 151.240.31.0/24,139057,datacenter_proxy,SG,ELD-AS-AP - Edgenext Legend Dynasty Pte. Ltd.
 103.145.174.0/24,139513,datacenter_proxy,IN,GIGHZISP-AS-IN - Gighz It Solutions Private Limited
 69.174.47.0/24,139625,datacenter_proxy,SG,ZEN-AS-AP - Zenlayer (Singapore) PTE. LTD
@@ -12723,13 +12723,13 @@ Prefix,ASN,AddressType,Country,RIPEName
 45.149.147.0/24,198883,datacenter_proxy,BG,asd-as Tabunscic Anatoli
 185.126.67.0/24,198883,datacenter_proxy,BG,asd-as Tabunscic Anatoli
 195.66.24.0/24,198883,datacenter_proxy,BG,asd-as Tabunscic Anatoli
-96.62.97.0/24,198969,datacenter_proxy,NL,Magna-Pars-Internet-Technologies-AS NovoServe B.V.
 82.21.214.0/24,198968,datacenter_proxy,ES,CYBERNETICOS Cyberneticos Hosting SL
 82.22.215.0/24,198968,datacenter_proxy,ES,CYBERNETICOS Cyberneticos Hosting SL
 82.23.207.0/24,198968,datacenter_proxy,ES,CYBERNETICOS Cyberneticos Hosting SL
 82.25.218.0/24,198968,datacenter_proxy,ES,CYBERNETICOS Cyberneticos Hosting SL
 82.26.211.0/24,198968,datacenter_proxy,ES,CYBERNETICOS Cyberneticos Hosting SL
 82.27.216.0/24,198968,datacenter_proxy,ES,CYBERNETICOS Cyberneticos Hosting SL
+96.62.97.0/24,198969,datacenter_proxy,NL,Magna-Pars-Internet-Technologies-AS NovoServe B.V.
 92.112.15.0/24,199081,datacenter_proxy,GR,LANCOM Lancom Ltd.
 92.112.50.0/24,199081,datacenter_proxy,GR,LANCOM Lancom Ltd.
 92.112.82.0/24,199081,datacenter_proxy,GR,LANCOM Lancom Ltd.
@@ -13038,6 +13038,7 @@ Prefix,ASN,AddressType,Country,RIPEName
 217.60.240.0/24,201279,datacenter_proxy,RU,Aulor Loginov Vladislav
 45.13.185.0/24,201446,datacenter_proxy,ES,PROFESIONALHOSTING Soluciones web on line s.l.
 45.154.57.0/24,201446,datacenter_proxy,ES,PROFESIONALHOSTING Soluciones web on line s.l.
+204.236.28.0/24,201501,datacenter_proxy,MH,isec-asn ISECLAYER INC
 2.57.152.0/22,201497,datacenter_proxy,GB,express-as STAT EXPRESS SERVICES LTD
 2.59.204.0/22,201497,datacenter_proxy,GB,express-as STAT EXPRESS SERVICES LTD
 45.150.44.0/22,201497,datacenter_proxy,GB,express-as STAT EXPRESS SERVICES LTD
@@ -13045,7 +13046,6 @@ Prefix,ASN,AddressType,Country,RIPEName
 171.22.52.0/22,201497,datacenter_proxy,GB,express-as STAT EXPRESS SERVICES LTD
 194.50.184.0/23,201497,datacenter_proxy,GB,express-as STAT EXPRESS SERVICES LTD
 194.50.188.0/23,201497,datacenter_proxy,GB,express-as STAT EXPRESS SERVICES LTD
-204.236.28.0/24,201501,datacenter_proxy,MH,isec-asn ISECLAYER INC
 104.252.179.0/24,201525,datacenter_proxy,BG,HZ-CA-AS HZ Hosting Ltd
 104.252.193.0/24,201525,datacenter_proxy,BG,HZ-CA-AS HZ Hosting Ltd
 151.247.111.0/24,201729,datacenter_proxy,GB,VALE-AS VALERUS LTD
@@ -15764,10 +15764,10 @@ Prefix,ASN,AddressType,Country,RIPEName
 45.207.21.0/24,209750,datacenter_proxy,GB,MBX-AS MBX DIGITAL LIMITED
 185.208.8.0/24,209811,datacenter_proxy,US,Intranet-AS Intranet Services LLC
 191.217.208.0/24,210387,datacenter_proxy,GB,GUARDY Guardy Limited
-193.233.128.0/24,210644,datacenter_proxy,RU,AEZA-AS AEZA GROUP LLC
-193.233.129.0/24,210644,datacenter_proxy,RU,AEZA-AS AEZA GROUP LLC
 45.8.94.0/24,210654,datacenter_proxy,NL,CUSTOMER-AS Des Capital B.V.
 167.17.56.0/23,210654,datacenter_proxy,NL,CUSTOMER-AS Des Capital B.V.
+193.233.128.0/24,210644,datacenter_proxy,RU,AEZA-AS AEZA GROUP LLC
+193.233.129.0/24,210644,datacenter_proxy,RU,AEZA-AS AEZA GROUP LLC
 31.42.124.0/24,210699,datacenter_proxy,FR,WEDEPLOY-SAS WEDEPLOY SAS
 145.79.177.0/24,210699,datacenter_proxy,FR,WEDEPLOY-SAS WEDEPLOY SAS
 46.226.151.0/24,210876,datacenter_proxy,ES,SERPAIO Invermae Solutions SL
@@ -18442,7 +18442,6 @@ Prefix,ASN,AddressType,Country,RIPEName
 201.67.31.0/24,214238,datacenter_proxy,GB,iwihost HOST TELECOM LTD
 213.166.94.0/24,214238,datacenter_proxy,GB,iwihost HOST TELECOM LTD
 216.74.64.0/24,214238,datacenter_proxy,GB,iwihost HOST TELECOM LTD
-151.242.68.0/24,214404,datacenter_proxy,FR,cloudducoeur Les Restaurants du Coeur - Les Relais du Coeur
 45.194.87.0/24,214413,datacenter_proxy,US,SecureLink WYOCORE TECHNOLOGIES LLC
 45.194.95.0/24,214413,datacenter_proxy,US,SecureLink WYOCORE TECHNOLOGIES LLC
 154.82.0.0/23,214413,datacenter_proxy,US,SecureLink WYOCORE TECHNOLOGIES LLC
@@ -18490,6 +18489,7 @@ Prefix,ASN,AddressType,Country,RIPEName
 212.134.12.0/22,214413,datacenter_proxy,US,SecureLink WYOCORE TECHNOLOGIES LLC
 212.134.66.0/23,214413,datacenter_proxy,US,SecureLink WYOCORE TECHNOLOGIES LLC
 212.134.68.0/22,214413,datacenter_proxy,US,SecureLink WYOCORE TECHNOLOGIES LLC
+151.242.68.0/24,214404,datacenter_proxy,FR,cloudducoeur Les Restaurants du Coeur - Les Relais du Coeur
 61.100.38.0/24,214432,datacenter_proxy,GB,"ZLIDC ZHILIAN TECHNOLOGY CO., LTD."
 64.204.194.0/23,214432,datacenter_proxy,GB,"ZLIDC ZHILIAN TECHNOLOGY CO., LTD."
 79.182.229.0/24,214432,datacenter_proxy,GB,"ZLIDC ZHILIAN TECHNOLOGY CO., LTD."
@@ -18519,10 +18519,10 @@ Prefix,ASN,AddressType,Country,RIPEName
 151.242.16.0/24,214987,datacenter_proxy,NL,GAME-HOSTING VibeGAMES B.V.
 120.181.227.0/24,215133,datacenter_proxy,PL,JAKUB-WITKOWSKI Jakub Witkowski
 120.181.255.0/24,215133,datacenter_proxy,PL,JAKUB-WITKOWSKI Jakub Witkowski
-31.56.223.0/24,215224,datacenter_proxy,NL,NOVOSERVE-CUSTOMERS-AS NovoServe B.V.
-154.6.15.0/24,215224,datacenter_proxy,NL,NOVOSERVE-CUSTOMERS-AS NovoServe B.V.
 45.39.93.0/24,215238,datacenter_proxy,TR,ONEMBILISIM IRFAN TUGRA ONEM
 68.68.255.0/24,215238,datacenter_proxy,TR,ONEMBILISIM IRFAN TUGRA ONEM
+31.56.223.0/24,215224,datacenter_proxy,NL,NOVOSERVE-CUSTOMERS-AS NovoServe B.V.
+154.6.15.0/24,215224,datacenter_proxy,NL,NOVOSERVE-CUSTOMERS-AS NovoServe B.V.
 5.231.117.0/24,215365,datacenter_proxy,DE,Threatoff Tom Gewiese
 45.142.30.0/24,215428,datacenter_proxy,UA,shinomiya Mykyta Skorobohatko
 45.83.8.0/22,215540,datacenter_proxy,GB,GCS-AS GLOBAL CONNECTIVITY SOLUTIONS LLP
@@ -18681,15 +18681,14 @@ Prefix,ASN,AddressType,Country,RIPEName
 216.24.212.0/24,218105,datacenter_proxy,VG,EXPRESS Express Technologies Ltd
 84.75.8.0/24,218113,datacenter_proxy,US,NEXORA-NET NEXORA TECHNOLOGY CONSULTING LLC
 151.247.45.0/24,218124,datacenter_proxy,IN,JME-TECHNOLOGIES-LLP JME TECHNOLOGIES LLP
-5.181.180.0/24,218253,datacenter_proxy,NL,Airnode Ivo de Witte trading as Airnode Hosting
 45.158.197.0/24,218261,datacenter_proxy,RU,DEN-AS Dimitriev Evgeny Nikolaevich
+5.181.180.0/24,218253,datacenter_proxy,NL,Airnode Ivo de Witte trading as Airnode Hosting
 188.119.71.0/24,218276,datacenter_proxy,RU,KENTAVREN-AS Trukhin Sergey Vladimirovich
 143.20.244.0/24,218322,datacenter_proxy,GE,VNL-AS Vsem Network LLC
 138.249.199.0/24,218354,datacenter_proxy,CY,big-hosting BIG HOSTING LTD
 138.249.205.0/24,218354,datacenter_proxy,CY,big-hosting BIG HOSTING LTD
 138.249.210.0/24,218354,datacenter_proxy,CY,big-hosting BIG HOSTING LTD
 140.233.179.0/24,218499,datacenter_proxy,US,ORG-ARNL1-AS Astra Route Networks LLC
-45.154.247.0/24,218568,datacenter_proxy,RU,SGP22-AS Shabalov Grigoriy Pavlovich
 79.183.52.0/24,218573,datacenter_proxy,HK,LITIAN-CENTURY-LIMITED LITIAN CENTURY LIMITED
 79.183.62.0/24,218573,datacenter_proxy,HK,LITIAN-CENTURY-LIMITED LITIAN CENTURY LIMITED
 151.240.229.0/24,218573,datacenter_proxy,HK,LITIAN-CENTURY-LIMITED LITIAN CENTURY LIMITED
@@ -18700,8 +18699,9 @@ Prefix,ASN,AddressType,Country,RIPEName
 162.141.249.0/24,218573,datacenter_proxy,HK,LITIAN-CENTURY-LIMITED LITIAN CENTURY LIMITED
 162.141.251.0/24,218573,datacenter_proxy,HK,LITIAN-CENTURY-LIMITED LITIAN CENTURY LIMITED
 162.141.254.0/24,218573,datacenter_proxy,HK,LITIAN-CENTURY-LIMITED LITIAN CENTURY LIMITED
-195.216.175.0/24,218687,datacenter_proxy,GE,VNL25-AS Vsem Network LLC
+45.154.247.0/24,218568,datacenter_proxy,RU,SGP22-AS Shabalov Grigoriy Pavlovich
 45.13.186.0/24,218688,datacenter_proxy,GE,WL661-AS WULDI LLC
+195.216.175.0/24,218687,datacenter_proxy,GE,VNL25-AS Vsem Network LLC
 87.121.216.0/24,218713,datacenter_proxy,GB,NETCENSUS-AS NETCENSUS LTD
 103.114.42.0/24,218712,datacenter_proxy,RU,MLL-AS Marketing Laboratory LLC
 80.253.249.0/24,218731,datacenter_proxy,LV,Andris-Jakovlevs Andris Jakovlevs
@@ -18736,8 +18736,8 @@ Prefix,ASN,AddressType,Country,RIPEName
 201.58.159.0/24,219010,datacenter_proxy,GE,Prosto-AS Prosto Solution LLC
 201.58.171.0/24,219010,datacenter_proxy,GE,Prosto-AS Prosto Solution LLC
 31.56.235.0/24,219072,datacenter_proxy,AE,ALMASAR AL MASAR AL RAQAMI COMPUTERS TRADING L.L.C
-167.17.62.0/23,219117,datacenter_proxy,DE,PlanA TA Consulting & Services GmbH
 151.246.5.0/24,219105,datacenter_proxy,AE,APFB AppFabric LLC
+167.17.62.0/23,219117,datacenter_proxy,DE,PlanA TA Consulting & Services GmbH
 37.235.158.0/24,219202,datacenter_proxy,RU,NEUROSIGNAL-AS NEUROSIGNAL LLC
 78.40.208.0/24,219202,datacenter_proxy,RU,NEUROSIGNAL-AS NEUROSIGNAL LLC
 217.217.10.0/24,219206,datacenter_proxy,MY,SVR4U-AS BRANDON MAXWELL LOOI
@@ -18806,14 +18806,14 @@ Prefix,ASN,AddressType,Country,RIPEName
 85.209.130.0/24,219380,datacenter_proxy,GB,ADNAANSIDDIQI Adnaan Siddiqi
 104.224.44.0/23,219429,datacenter_proxy,DE,Project TA Consulting & Services GmbH
 151.246.209.0/24,219447,datacenter_proxy,HK,FLASHSPEEDLIMITED HONG KONG FLASH SPEED LIMITED
-45.94.36.0/24,219464,datacenter_proxy,GB,FORESTSNET-CLOUD FORESTSNET LTD
-45.131.213.0/24,219464,datacenter_proxy,GB,FORESTSNET-CLOUD FORESTSNET LTD
-45.155.70.0/24,219464,datacenter_proxy,GB,FORESTSNET-CLOUD FORESTSNET LTD
 79.98.35.0/24,219469,datacenter_proxy,GB,PRIVATEBYTE-MNT PrivateByte Ltd
 87.232.92.0/24,219469,datacenter_proxy,GB,PRIVATEBYTE-MNT PrivateByte Ltd
 130.78.184.0/24,219469,datacenter_proxy,GB,PRIVATEBYTE-MNT PrivateByte Ltd
 144.225.93.0/24,219469,datacenter_proxy,GB,PRIVATEBYTE-MNT PrivateByte Ltd
 157.254.233.0/24,219469,datacenter_proxy,GB,PRIVATEBYTE-MNT PrivateByte Ltd
+45.94.36.0/24,219464,datacenter_proxy,GB,FORESTSNET-CLOUD FORESTSNET LTD
+45.131.213.0/24,219464,datacenter_proxy,GB,FORESTSNET-CLOUD FORESTSNET LTD
+45.155.70.0/24,219464,datacenter_proxy,GB,FORESTSNET-CLOUD FORESTSNET LTD
 2.56.249.0/24,262287,datacenter_proxy,BR,AS262287 - Latitude.sh LTDA
 45.38.67.0/24,262287,datacenter_proxy,BR,AS262287 - Latitude.sh LTDA
 45.38.88.0/24,262287,datacenter_proxy,BR,AS262287 - Latitude.sh LTDA
@@ -19020,9 +19020,9 @@ Prefix,ASN,AddressType,Country,RIPEName
 89.32.126.0/24,265770,datacenter_proxy,HN,"AS265770 - GRUPO LANA, S.A."
 164.163.124.0/22,265770,datacenter_proxy,HN,"AS265770 - GRUPO LANA, S.A."
 195.88.147.0/24,265770,datacenter_proxy,HN,"AS265770 - GRUPO LANA, S.A."
+23.226.16.0/22,265849,datacenter_proxy,HN,AS265849 - HONDURAS ADELANTE SA
 45.71.17.0/24,265827,datacenter_proxy,HN,AS265827 - CAPITALFUTURO SA
 45.86.20.0/22,265827,datacenter_proxy,HN,AS265827 - CAPITALFUTURO SA
-23.226.16.0/22,265849,datacenter_proxy,HN,AS265849 - HONDURAS ADELANTE SA
 23.226.24.0/22,266820,datacenter_proxy,HN,AS266820 - HAMMERHEAD DIVE S.A.
 23.227.68.0/22,266820,datacenter_proxy,HN,AS266820 - HAMMERHEAD DIVE S.A.
 107.166.4.0/22,266820,datacenter_proxy,HN,AS266820 - HAMMERHEAD DIVE S.A.
@@ -19275,6 +19275,26 @@ Prefix,ASN,AddressType,Country,RIPEName
 147.78.48.0/22,396319,datacenter_proxy,US,US-INTERNET-396319 - Oxylabs
 176.101.172.0/22,396319,datacenter_proxy,US,US-INTERNET-396319 - Oxylabs
 194.55.228.0/22,396319,datacenter_proxy,US,US-INTERNET-396319 - Oxylabs
+2.57.20.0/23,396362,datacenter_proxy,US,"LEASEWEB-USA-NYC - Leaseweb USA, Inc."
+31.56.127.0/24,396362,datacenter_proxy,US,"LEASEWEB-USA-NYC - Leaseweb USA, Inc."
+40.27.21.0/24,396362,datacenter_proxy,US,"LEASEWEB-USA-NYC - Leaseweb USA, Inc."
+46.202.68.0/24,396362,datacenter_proxy,US,"LEASEWEB-USA-NYC - Leaseweb USA, Inc."
+91.124.32.0/24,396362,datacenter_proxy,US,"LEASEWEB-USA-NYC - Leaseweb USA, Inc."
+136.0.97.0/24,396362,datacenter_proxy,US,"LEASEWEB-USA-NYC - Leaseweb USA, Inc."
+136.0.101.0/24,396362,datacenter_proxy,US,"LEASEWEB-USA-NYC - Leaseweb USA, Inc."
+136.0.103.0/24,396362,datacenter_proxy,US,"LEASEWEB-USA-NYC - Leaseweb USA, Inc."
+136.0.105.0/24,396362,datacenter_proxy,US,"LEASEWEB-USA-NYC - Leaseweb USA, Inc."
+136.0.186.0/24,396362,datacenter_proxy,US,"LEASEWEB-USA-NYC - Leaseweb USA, Inc."
+136.0.189.0/24,396362,datacenter_proxy,US,"LEASEWEB-USA-NYC - Leaseweb USA, Inc."
+148.135.158.0/24,396362,datacenter_proxy,US,"LEASEWEB-USA-NYC - Leaseweb USA, Inc."
+152.163.40.0/22,396362,datacenter_proxy,US,"LEASEWEB-USA-NYC - Leaseweb USA, Inc."
+152.163.68.0/22,396362,datacenter_proxy,US,"LEASEWEB-USA-NYC - Leaseweb USA, Inc."
+152.163.92.0/22,396362,datacenter_proxy,US,"LEASEWEB-USA-NYC - Leaseweb USA, Inc."
+152.163.144.0/22,396362,datacenter_proxy,US,"LEASEWEB-USA-NYC - Leaseweb USA, Inc."
+152.163.168.0/22,396362,datacenter_proxy,US,"LEASEWEB-USA-NYC - Leaseweb USA, Inc."
+152.163.196.0/22,396362,datacenter_proxy,US,"LEASEWEB-USA-NYC - Leaseweb USA, Inc."
+152.163.220.0/22,396362,datacenter_proxy,US,"LEASEWEB-USA-NYC - Leaseweb USA, Inc."
+152.163.244.0/22,396362,datacenter_proxy,US,"LEASEWEB-USA-NYC - Leaseweb USA, Inc."
 2.58.30.0/24,396356,datacenter_proxy,US,LATITUDE-SH - Latitude.sh
 2.58.31.0/24,396356,datacenter_proxy,US,LATITUDE-SH - Latitude.sh
 2.58.174.0/24,396356,datacenter_proxy,US,LATITUDE-SH - Latitude.sh
@@ -19559,26 +19579,6 @@ Prefix,ASN,AddressType,Country,RIPEName
 216.246.2.0/24,396356,datacenter_proxy,US,LATITUDE-SH - Latitude.sh
 216.246.24.0/24,396356,datacenter_proxy,US,LATITUDE-SH - Latitude.sh
 216.246.42.0/24,396356,datacenter_proxy,US,LATITUDE-SH - Latitude.sh
-2.57.20.0/23,396362,datacenter_proxy,US,"LEASEWEB-USA-NYC - Leaseweb USA, Inc."
-31.56.127.0/24,396362,datacenter_proxy,US,"LEASEWEB-USA-NYC - Leaseweb USA, Inc."
-40.27.21.0/24,396362,datacenter_proxy,US,"LEASEWEB-USA-NYC - Leaseweb USA, Inc."
-46.202.68.0/24,396362,datacenter_proxy,US,"LEASEWEB-USA-NYC - Leaseweb USA, Inc."
-91.124.32.0/24,396362,datacenter_proxy,US,"LEASEWEB-USA-NYC - Leaseweb USA, Inc."
-136.0.97.0/24,396362,datacenter_proxy,US,"LEASEWEB-USA-NYC - Leaseweb USA, Inc."
-136.0.101.0/24,396362,datacenter_proxy,US,"LEASEWEB-USA-NYC - Leaseweb USA, Inc."
-136.0.103.0/24,396362,datacenter_proxy,US,"LEASEWEB-USA-NYC - Leaseweb USA, Inc."
-136.0.105.0/24,396362,datacenter_proxy,US,"LEASEWEB-USA-NYC - Leaseweb USA, Inc."
-136.0.186.0/24,396362,datacenter_proxy,US,"LEASEWEB-USA-NYC - Leaseweb USA, Inc."
-136.0.189.0/24,396362,datacenter_proxy,US,"LEASEWEB-USA-NYC - Leaseweb USA, Inc."
-148.135.158.0/24,396362,datacenter_proxy,US,"LEASEWEB-USA-NYC - Leaseweb USA, Inc."
-152.163.40.0/22,396362,datacenter_proxy,US,"LEASEWEB-USA-NYC - Leaseweb USA, Inc."
-152.163.68.0/22,396362,datacenter_proxy,US,"LEASEWEB-USA-NYC - Leaseweb USA, Inc."
-152.163.92.0/22,396362,datacenter_proxy,US,"LEASEWEB-USA-NYC - Leaseweb USA, Inc."
-152.163.144.0/22,396362,datacenter_proxy,US,"LEASEWEB-USA-NYC - Leaseweb USA, Inc."
-152.163.168.0/22,396362,datacenter_proxy,US,"LEASEWEB-USA-NYC - Leaseweb USA, Inc."
-152.163.196.0/22,396362,datacenter_proxy,US,"LEASEWEB-USA-NYC - Leaseweb USA, Inc."
-152.163.220.0/22,396362,datacenter_proxy,US,"LEASEWEB-USA-NYC - Leaseweb USA, Inc."
-152.163.244.0/22,396362,datacenter_proxy,US,"LEASEWEB-USA-NYC - Leaseweb USA, Inc."
 94.131.52.0/24,397044,datacenter_proxy,US,MY-TEC-SA - My Tec Sa
 94.131.55.0/24,397044,datacenter_proxy,US,MY-TEC-SA - My Tec Sa
 94.131.57.0/24,397044,datacenter_proxy,US,MY-TEC-SA - My Tec Sa
@@ -20331,13 +20331,13 @@ Prefix,ASN,AddressType,Country,RIPEName
 194.64.91.0/24,401776,datacenter_proxy,US,AS-CUSTOMER - IDC Cube
 23.182.128.0/24,401933,datacenter_proxy,US,HASHIT - HashIT
 66.253.98.0/24,402072,datacenter_proxy,US,OZONTI-NETWORK-LLC - OZONTI NETWORK LLC
-23.154.220.0/24,402285,datacenter_proxy,US,MATTHEW-ISP - Matthew Daniel Brown LLC
 16.216.132.0/24,402289,datacenter_proxy,US,WEBGIST - Webgist LLC
 31.57.222.0/24,402289,datacenter_proxy,US,WEBGIST - Webgist LLC
 79.182.190.0/24,402289,datacenter_proxy,US,WEBGIST - Webgist LLC
 79.183.93.0/24,402289,datacenter_proxy,US,WEBGIST - Webgist LLC
 151.246.144.0/24,402289,datacenter_proxy,US,WEBGIST - Webgist LLC
 151.246.163.0/24,402289,datacenter_proxy,US,WEBGIST - Webgist LLC
+23.154.220.0/24,402285,datacenter_proxy,US,MATTHEW-ISP - Matthew Daniel Brown LLC
 66.251.136.0/24,402447,datacenter_proxy,US,STREAMWAYS-CORE-ASN - Streamways LLC
 103.204.23.0/24,402475,datacenter_proxy,PH,DELTA-CONSTRUCTORS - Delta Constructors LLC
 103.227.211.0/24,402475,datacenter_proxy,PH,DELTA-CONSTRUCTORS - Delta Constructors LLC
