@@ -4,8 +4,6 @@ Prefix,ASN,AddressType,Country,RIPEName
 154.21.238.0/24,174,vpn,US,"COGENT-174 - Cogent Communications, LLC"
 181.41.202.0/24,174,vpn,US,"COGENT-174 - Cogent Communications, LLC"
 181.41.206.0/24,174,vpn,US,"COGENT-174 - Cogent Communications, LLC"
-191.96.168.0/24,174,vpn,US,"COGENT-174 - Cogent Communications, LLC"
-195.78.54.0/24,174,vpn,US,"COGENT-174 - Cogent Communications, LLC"
 207.204.229.0/24,174,vpn,US,"COGENT-174 - Cogent Communications, LLC"
 209.107.195.0/24,174,vpn,US,"COGENT-174 - Cogent Communications, LLC"
 216.131.104.0/24,174,vpn,US,"COGENT-174 - Cogent Communications, LLC"
@@ -500,17 +498,8 @@ Prefix,ASN,AddressType,Country,RIPEName
 136.23.0.0/19,15169,vpn,US,GOOGLE - Google LLC
 136.23.32.0/19,15169,vpn,US,GOOGLE - Google LLC
 162.120.128.0/17,15169,vpn,US,GOOGLE - Google LLC
-82.47.166.0/24,16276,vpn,FR,OVH OVH SAS
 148.135.192.0/24,16276,vpn,FR,OVH OVH SAS
 5.62.51.0/24,16397,vpn,BR,AS16397 - EQUINIX BRASIL
-172.111.144.0/24,16509,vpn,US,"AMAZON-02 - Amazon.com, Inc."
-172.111.149.0/24,16509,vpn,US,"AMAZON-02 - Amazon.com, Inc."
-172.111.166.0/24,16509,vpn,US,"AMAZON-02 - Amazon.com, Inc."
-172.111.172.0/24,16509,vpn,US,"AMAZON-02 - Amazon.com, Inc."
-172.111.180.0/24,16509,vpn,US,"AMAZON-02 - Amazon.com, Inc."
-172.111.190.0/24,16509,vpn,US,"AMAZON-02 - Amazon.com, Inc."
-172.111.191.0/24,16509,vpn,US,"AMAZON-02 - Amazon.com, Inc."
-185.200.13.0/24,16509,vpn,US,"AMAZON-02 - Amazon.com, Inc."
 23.151.20.0/24,16740,vpn,US,DX-SECURE - DOXX.NET CORPORATION
 63.236.138.0/24,16740,vpn,US,DX-SECURE - DOXX.NET CORPORATION
 64.255.26.0/24,16740,vpn,US,DX-SECURE - DOXX.NET CORPORATION
@@ -555,6 +544,14 @@ Prefix,ASN,AddressType,Country,RIPEName
 207.207.201.0/24,16740,vpn,US,DX-SECURE - DOXX.NET CORPORATION
 208.116.216.0/24,16740,vpn,US,DX-SECURE - DOXX.NET CORPORATION
 208.116.239.0/24,16740,vpn,US,DX-SECURE - DOXX.NET CORPORATION
+172.111.144.0/24,16509,vpn,US,"AMAZON-02 - Amazon.com, Inc."
+172.111.149.0/24,16509,vpn,US,"AMAZON-02 - Amazon.com, Inc."
+172.111.166.0/24,16509,vpn,US,"AMAZON-02 - Amazon.com, Inc."
+172.111.172.0/24,16509,vpn,US,"AMAZON-02 - Amazon.com, Inc."
+172.111.180.0/24,16509,vpn,US,"AMAZON-02 - Amazon.com, Inc."
+172.111.190.0/24,16509,vpn,US,"AMAZON-02 - Amazon.com, Inc."
+172.111.191.0/24,16509,vpn,US,"AMAZON-02 - Amazon.com, Inc."
+185.200.13.0/24,16509,vpn,US,"AMAZON-02 - Amazon.com, Inc."
 23.159.216.0/24,17243,vpn,US,BYTENODE-AS - Byte Node LLC
 142.249.242.0/24,17243,vpn,US,BYTENODE-AS - Byte Node LLC
 157.254.167.0/24,17378,vpn,US,"AS17378 - TierPoint, LLC"
@@ -568,7 +565,6 @@ Prefix,ASN,AddressType,Country,RIPEName
 23.230.129.0/24,18779,vpn,US,EGIHOSTING - EGIHosting
 157.254.166.0/24,21700,vpn,US,"NEPTUNE-NETWORKS - Neptune Networks, LLC"
 98.98.33.0/24,21859,vpn,US,ZEN-ECN - Zenlayer Inc
-107.150.113.0/24,21859,vpn,US,ZEN-ECN - Zenlayer Inc
 107.151.163.0/24,21859,vpn,US,ZEN-ECN - Zenlayer Inc
 128.1.171.0/24,21859,vpn,US,ZEN-ECN - Zenlayer Inc
 128.1.223.0/24,21859,vpn,US,ZEN-ECN - Zenlayer Inc
@@ -676,6 +672,7 @@ Prefix,ASN,AddressType,Country,RIPEName
 209.222.246.0/24,26241,vpn,US,3ZNET-CVG001 - 3z.net
 173.237.207.0/24,26527,vpn,US,LIGHTWAVE-NETWORKS - LightWave Networks
 167.253.16.0/22,26548,vpn,US,PUREVOLTAGE-INC - PureVoltage Hosting Inc.
+151.243.201.0/24,30083,vpn,DE,AS-30083-US-VELIA-NET - velia.net
 45.43.206.0/24,30088,vpn,US,GC-852-30088 - GTHost
 46.202.84.0/24,30088,vpn,US,GC-852-30088 - GTHost
 46.203.14.0/24,30088,vpn,US,GC-852-30088 - GTHost
@@ -712,7 +709,6 @@ Prefix,ASN,AddressType,Country,RIPEName
 217.217.194.0/24,30088,vpn,US,GC-852-30088 - GTHost
 216.168.1.0/24,30094,vpn,US,"GIGANEWS - Giganews, Inc."
 216.168.2.0/24,30094,vpn,US,"GIGANEWS - Giganews, Inc."
-151.243.201.0/24,30083,vpn,DE,AS-30083-US-VELIA-NET - velia.net
 23.160.24.0/24,30671,vpn,US,DATABRIDGE - Data Bridge Limited
 102.129.172.0/24,32181,vpn,US,ASN-GIGENET - GigeNET
 102.129.175.0/24,32181,vpn,US,ASN-GIGENET - GigeNET
@@ -839,11 +835,11 @@ Prefix,ASN,AddressType,Country,RIPEName
 193.104.222.0/24,42201,vpn,SE,PVDataNet PVDataNet AB
 193.181.35.0/24,42201,vpn,SE,PVDataNet PVDataNet AB
 194.132.123.0/24,42201,vpn,SE,PVDataNet PVDataNet AB
-185.157.160.0/23,42675,vpn,SE,OBEHOSTING Obehosting AB
-185.157.162.0/24,42675,vpn,SE,OBEHOSTING Obehosting AB
-185.157.163.0/24,42675,vpn,SE,OBEHOSTING Obehosting AB
-217.64.148.0/23,42675,vpn,SE,OBEHOSTING Obehosting AB
-217.64.150.0/24,42675,vpn,SE,OBEHOSTING Obehosting AB
+185.157.160.0/23,42675,vpn,SE,OBEHOSTING Obenet AB
+185.157.162.0/24,42675,vpn,SE,OBEHOSTING Obenet AB
+185.157.163.0/24,42675,vpn,SE,OBEHOSTING Obenet AB
+217.64.148.0/23,42675,vpn,SE,OBEHOSTING Obenet AB
+217.64.150.0/24,42675,vpn,SE,OBEHOSTING Obenet AB
 45.8.71.0/24,42708,vpn,SE,GLESYS Glesys Sweden AB
 45.91.21.0/24,42708,vpn,SE,GLESYS Glesys Sweden AB
 45.92.228.0/24,42708,vpn,SE,GLESYS Glesys Sweden AB
@@ -2528,7 +2524,6 @@ Prefix,ASN,AddressType,Country,RIPEName
 187.40.240.0/24,147049,vpn,AU,PACKETHUBSA-AS-AP - PacketHub S.A.
 196.251.65.0/24,149208,vpn,IN,RAKESSEN-AS-IN - RAKESH TELESOFT
 102.129.234.0/24,152698,vpn,BD,ZORN-AS-AP - Zorn Technologies
-102.129.235.0/24,152698,vpn,BD,ZORN-AS-AP - Zorn Technologies
 45.128.130.0/24,197165,vpn,RU,HORIZONVPS-AS Khachatryan Armen Martirosovich
 45.128.131.0/24,197165,vpn,RU,HORIZONVPS-AS Khachatryan Armen Martirosovich
 189.74.106.0/24,197165,vpn,RU,HORIZONVPS-AS Khachatryan Armen Martirosovich
@@ -3418,7 +3413,6 @@ Prefix,ASN,AddressType,Country,RIPEName
 185.159.157.0/24,209103,vpn,CH,ProtonVPN Proton AG
 185.159.159.0/24,209103,vpn,CH,ProtonVPN Proton AG
 194.126.177.0/24,209103,vpn,CH,ProtonVPN Proton AG
-193.34.232.0/24,209181,vpn,GB,ZENEX5IVE-NL Zenex 5ive Limited
 72.56.42.0/24,209183,vpn,GE,AkhaliNet-as AkhaliNet LLC
 72.56.43.0/24,209183,vpn,GE,AkhaliNet-as AkhaliNet LLC
 72.56.44.0/24,209183,vpn,GE,AkhaliNet-as AkhaliNet LLC
@@ -3451,7 +3445,7 @@ Prefix,ASN,AddressType,Country,RIPEName
 193.233.100.0/24,209183,vpn,GE,AkhaliNet-as AkhaliNet LLC
 193.233.101.0/24,209183,vpn,GE,AkhaliNet-as AkhaliNet LLC
 193.233.228.0/24,209183,vpn,GE,AkhaliNet-as AkhaliNet LLC
-13.143.145.0/24,209604,vpn,TR,ZENIX ZENIX VERI MERKEZLERI HIZMETLERI VE LIMITED SIRKETI
+193.34.232.0/24,209181,vpn,GB,ZENEX5IVE-NL Zenex 5ive Limited
 88.214.52.0/24,209734,vpn,GB,STARFALL STARFALL DISTRIBUTION LTD
 94.198.184.0/24,209827,vpn,US,INFOSECVPN-AS Del Andujar
 31.169.123.0/24,209854,vpn,PA,Cyberzonehub Cyberzone S.A.
@@ -4049,6 +4043,7 @@ Prefix,ASN,AddressType,Country,RIPEName
 45.157.139.0/24,212238,vpn,GB,CDNEXT Datacamp Limited
 45.159.13.0/24,212238,vpn,GB,CDNEXT Datacamp Limited
 45.159.15.0/24,212238,vpn,GB,CDNEXT Datacamp Limited
+46.202.32.0/24,212238,vpn,GB,CDNEXT Datacamp Limited
 46.202.225.0/24,212238,vpn,GB,CDNEXT Datacamp Limited
 51.241.209.0/24,212238,vpn,GB,CDNEXT Datacamp Limited
 62.100.211.0/24,212238,vpn,GB,CDNEXT Datacamp Limited
@@ -4237,6 +4232,7 @@ Prefix,ASN,AddressType,Country,RIPEName
 93.185.161.0/24,212238,vpn,GB,CDNEXT Datacamp Limited
 95.134.30.0/24,212238,vpn,GB,CDNEXT Datacamp Limited
 95.134.124.0/24,212238,vpn,GB,CDNEXT Datacamp Limited
+95.134.129.0/24,212238,vpn,GB,CDNEXT Datacamp Limited
 98.159.40.0/24,212238,vpn,GB,CDNEXT Datacamp Limited
 98.159.233.0/24,212238,vpn,GB,CDNEXT Datacamp Limited
 102.129.132.0/24,212238,vpn,GB,CDNEXT Datacamp Limited
@@ -6329,11 +6325,16 @@ Prefix,ASN,AddressType,Country,RIPEName
 207.244.208.0/24,401418,vpn,US,GLOBAL-PEERING-ALLIANCE - Red Team LTD
 87.83.162.0/24,401776,vpn,US,AS-CUSTOMER - IDC Cube
 87.84.67.0/24,401776,vpn,US,AS-CUSTOMER - IDC Cube
+89.30.186.0/24,401776,vpn,US,AS-CUSTOMER - IDC Cube
+89.30.190.0/24,401776,vpn,US,AS-CUSTOMER - IDC Cube
 94.118.111.0/24,401776,vpn,US,AS-CUSTOMER - IDC Cube
 94.118.116.0/24,401776,vpn,US,AS-CUSTOMER - IDC Cube
 94.118.137.0/24,401776,vpn,US,AS-CUSTOMER - IDC Cube
 94.118.156.0/24,401776,vpn,US,AS-CUSTOMER - IDC Cube
 94.118.179.0/24,401776,vpn,US,AS-CUSTOMER - IDC Cube
+149.245.205.0/24,401776,vpn,US,AS-CUSTOMER - IDC Cube
+149.245.206.0/24,401776,vpn,US,AS-CUSTOMER - IDC Cube
+149.245.207.0/24,401776,vpn,US,AS-CUSTOMER - IDC Cube
 160.21.150.0/24,401776,vpn,US,AS-CUSTOMER - IDC Cube
 179.69.116.0/24,401776,vpn,US,AS-CUSTOMER - IDC Cube
 179.253.53.0/24,401776,vpn,US,AS-CUSTOMER - IDC Cube
@@ -6357,9 +6358,15 @@ Prefix,ASN,AddressType,Country,RIPEName
 162.141.36.0/24,402267,vpn,US,HADOOPSKY - Hadoopsky LLC
 217.65.70.0/24,402267,vpn,US,HADOOPSKY - Hadoopsky LLC
 177.177.238.0/24,402289,vpn,US,WEBGIST - Webgist LLC
+45.149.5.0/24,402671,vpn,US,FROCEL - Frontier Ridge Outdoor Camping Equipment LLC
 83.245.47.0/24,402671,vpn,US,FROCEL - Frontier Ridge Outdoor Camping Equipment LLC
 87.83.160.0/24,402671,vpn,US,FROCEL - Frontier Ridge Outdoor Camping Equipment LLC
 87.84.159.0/24,402671,vpn,US,FROCEL - Frontier Ridge Outdoor Camping Equipment LLC
+89.30.165.0/24,402671,vpn,US,FROCEL - Frontier Ridge Outdoor Camping Equipment LLC
+89.30.183.0/24,402671,vpn,US,FROCEL - Frontier Ridge Outdoor Camping Equipment LLC
+89.30.188.0/24,402671,vpn,US,FROCEL - Frontier Ridge Outdoor Camping Equipment LLC
+149.245.203.0/24,402671,vpn,US,FROCEL - Frontier Ridge Outdoor Camping Equipment LLC
+149.245.204.0/24,402671,vpn,US,FROCEL - Frontier Ridge Outdoor Camping Equipment LLC
 177.201.204.0/24,402671,vpn,US,FROCEL - Frontier Ridge Outdoor Camping Equipment LLC
 191.45.45.0/24,402671,vpn,US,FROCEL - Frontier Ridge Outdoor Camping Equipment LLC
 195.180.243.0/24,402671,vpn,US,FROCEL - Frontier Ridge Outdoor Camping Equipment LLC
@@ -6367,6 +6374,7 @@ Prefix,ASN,AddressType,Country,RIPEName
 200.138.37.0/24,402671,vpn,US,FROCEL - Frontier Ridge Outdoor Camping Equipment LLC
 200.141.53.0/24,402671,vpn,US,FROCEL - Frontier Ridge Outdoor Camping Equipment LLC
 200.180.185.0/24,402671,vpn,US,FROCEL - Frontier Ridge Outdoor Camping Equipment LLC
+212.17.232.0/24,402671,vpn,US,FROCEL - Frontier Ridge Outdoor Camping Equipment LLC
 212.134.81.0/24,402671,vpn,US,FROCEL - Frontier Ridge Outdoor Camping Equipment LLC
 212.134.254.0/24,402671,vpn,US,FROCEL - Frontier Ridge Outdoor Camping Equipment LLC
 212.135.68.0/24,402671,vpn,US,FROCEL - Frontier Ridge Outdoor Camping Equipment LLC
@@ -6378,16 +6386,20 @@ Prefix,ASN,AddressType,Country,RIPEName
 68.164.175.0/24,402899,vpn,US,PTLHL - Prestige Travel Luggage House LLC
 68.164.185.0/24,402899,vpn,US,PTLHL - Prestige Travel Luggage House LLC
 68.164.186.0/24,402899,vpn,US,PTLHL - Prestige Travel Luggage House LLC
+82.139.241.0/24,402899,vpn,US,PTLHL - Prestige Travel Luggage House LLC
 87.83.126.0/24,402899,vpn,US,PTLHL - Prestige Travel Luggage House LLC
 87.84.157.0/24,402899,vpn,US,PTLHL - Prestige Travel Luggage House LLC
+89.30.187.0/24,402899,vpn,US,PTLHL - Prestige Travel Luggage House LLC
 152.234.142.0/24,402899,vpn,US,PTLHL - Prestige Travel Luggage House LLC
 189.12.165.0/24,402899,vpn,US,PTLHL - Prestige Travel Luggage House LLC
 189.30.76.0/24,402899,vpn,US,PTLHL - Prestige Travel Luggage House LLC
 189.31.10.0/24,402899,vpn,US,PTLHL - Prestige Travel Luggage House LLC
 189.73.45.0/24,402899,vpn,US,PTLHL - Prestige Travel Luggage House LLC
+193.111.170.0/24,402899,vpn,US,PTLHL - Prestige Travel Luggage House LLC
 195.180.240.0/24,402899,vpn,US,PTLHL - Prestige Travel Luggage House LLC
 195.180.247.0/24,402899,vpn,US,PTLHL - Prestige Travel Luggage House LLC
 212.60.146.0/24,402899,vpn,US,PTLHL - Prestige Travel Luggage House LLC
+212.60.155.0/24,402899,vpn,US,PTLHL - Prestige Travel Luggage House LLC
 212.134.39.0/24,402899,vpn,US,PTLHL - Prestige Travel Luggage House LLC
 212.134.247.0/24,402899,vpn,US,PTLHL - Prestige Travel Luggage House LLC
 212.135.23.0/24,402899,vpn,US,PTLHL - Prestige Travel Luggage House LLC
