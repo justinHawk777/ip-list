@@ -55,8 +55,8 @@ Prefix,ASN,AddressType,Country,RIPEName
 206.123.129.0/24,3223,vpn,GB,VOXILITY Voxility LLP
 206.123.143.0/24,3223,vpn,GB,VOXILITY Voxility LLP
 206.123.150.0/24,3223,vpn,GB,VOXILITY Voxility LLP
-185.172.185.0/24,3255,vpn,UA,UARNET-AS LLC EKSINTECH
 103.125.235.0/24,3258,vpn,JP,XTOM-JAPAN xTom Japan Corporation
+185.172.185.0/24,3255,vpn,UA,UARNET-AS LLC EKSINTECH
 84.247.105.0/24,3257,vpn,US,GTT-BACKBONE GTT Communications Inc.
 89.149.52.0/24,3257,vpn,US,GTT-BACKBONE GTT Communications Inc.
 142.248.2.0/23,3257,vpn,US,GTT-BACKBONE GTT Communications Inc.
@@ -81,6 +81,7 @@ Prefix,ASN,AddressType,Country,RIPEName
 153.75.62.0/24,7979,vpn,US,"SERVERS-COM - Servers.com, Inc."
 205.147.26.0/24,7979,vpn,US,"SERVERS-COM - Servers.com, Inc."
 185.159.156.0/24,8473,vpn,SE,BAHNHOF Bahnhof AB
+191.96.214.0/24,9280,vpn,AU,SAU-NET-AU - Servers Australia Pty Ltd
 5.45.38.0/24,9009,vpn,RO,M247 M247 Europe SRL
 5.180.138.0/24,9009,vpn,RO,M247 M247 Europe SRL
 31.6.56.0/24,9009,vpn,RO,M247 M247 Europe SRL
@@ -338,7 +339,6 @@ Prefix,ASN,AddressType,Country,RIPEName
 217.19.24.0/24,9009,vpn,RO,M247 M247 Europe SRL
 217.64.126.0/24,9009,vpn,RO,M247 M247 Europe SRL
 217.64.151.0/24,9009,vpn,RO,M247 M247 Europe SRL
-191.96.214.0/24,9280,vpn,AU,SAU-NET-AU - Servers Australia Pty Ltd
 23.234.68.0/22,11878,vpn,US,"TZULO - tzulo, inc."
 23.234.73.0/24,11878,vpn,US,"TZULO - tzulo, inc."
 23.234.74.0/23,11878,vpn,US,"TZULO - tzulo, inc."
@@ -360,13 +360,6 @@ Prefix,ASN,AddressType,Country,RIPEName
 162.120.128.0/17,15169,vpn,US,GOOGLE - Google LLC
 148.135.192.0/24,16276,vpn,FR,OVH OVH SAS
 5.62.51.0/24,16397,vpn,BR,AS16397 - EQUINIX BRASIL
-172.111.144.0/24,16509,vpn,US,"AMAZON-02 - Amazon.com, Inc."
-172.111.149.0/24,16509,vpn,US,"AMAZON-02 - Amazon.com, Inc."
-172.111.166.0/24,16509,vpn,US,"AMAZON-02 - Amazon.com, Inc."
-172.111.172.0/24,16509,vpn,US,"AMAZON-02 - Amazon.com, Inc."
-172.111.180.0/24,16509,vpn,US,"AMAZON-02 - Amazon.com, Inc."
-172.111.190.0/23,16509,vpn,US,"AMAZON-02 - Amazon.com, Inc."
-185.200.13.0/24,16509,vpn,US,"AMAZON-02 - Amazon.com, Inc."
 23.151.20.0/24,16740,vpn,US,DX-SECURE - DOXX.NET CORPORATION
 63.236.138.0/24,16740,vpn,US,DX-SECURE - DOXX.NET CORPORATION
 64.255.26.0/24,16740,vpn,US,DX-SECURE - DOXX.NET CORPORATION
@@ -392,6 +385,13 @@ Prefix,ASN,AddressType,Country,RIPEName
 207.207.200.0/23,16740,vpn,US,DX-SECURE - DOXX.NET CORPORATION
 208.116.216.0/24,16740,vpn,US,DX-SECURE - DOXX.NET CORPORATION
 208.116.239.0/24,16740,vpn,US,DX-SECURE - DOXX.NET CORPORATION
+172.111.144.0/24,16509,vpn,US,"AMAZON-02 - Amazon.com, Inc."
+172.111.149.0/24,16509,vpn,US,"AMAZON-02 - Amazon.com, Inc."
+172.111.166.0/24,16509,vpn,US,"AMAZON-02 - Amazon.com, Inc."
+172.111.172.0/24,16509,vpn,US,"AMAZON-02 - Amazon.com, Inc."
+172.111.180.0/24,16509,vpn,US,"AMAZON-02 - Amazon.com, Inc."
+172.111.190.0/23,16509,vpn,US,"AMAZON-02 - Amazon.com, Inc."
+185.200.13.0/24,16509,vpn,US,"AMAZON-02 - Amazon.com, Inc."
 23.159.216.0/24,17243,vpn,US,BYTENODE-AS - Byte Node LLC
 142.249.242.0/24,17243,vpn,US,BYTENODE-AS - Byte Node LLC
 157.254.167.0/24,17378,vpn,US,"AS17378 - TierPoint, LLC"
@@ -405,6 +405,7 @@ Prefix,ASN,AddressType,Country,RIPEName
 23.230.129.0/24,18779,vpn,US,EGIHOSTING - EGIHosting
 157.254.166.0/24,21700,vpn,US,"NEPTUNE-NETWORKS - Neptune Networks, LLC"
 98.98.33.0/24,21859,vpn,US,ZEN-ECN - Zenlayer Inc
+107.150.113.0/24,21859,vpn,US,ZEN-ECN - Zenlayer Inc
 107.151.163.0/24,21859,vpn,US,ZEN-ECN - Zenlayer Inc
 128.1.171.0/24,21859,vpn,US,ZEN-ECN - Zenlayer Inc
 128.1.223.0/24,21859,vpn,US,ZEN-ECN - Zenlayer Inc
@@ -508,7 +509,6 @@ Prefix,ASN,AddressType,Country,RIPEName
 155.117.245.0/24,30088,vpn,US,GC-852-30088 - GTHost
 159.253.3.0/24,30088,vpn,US,GC-852-30088 - GTHost
 173.232.182.0/24,30088,vpn,US,GC-852-30088 - GTHost
-173.232.201.0/24,30088,vpn,US,GC-852-30088 - GTHost
 178.83.209.0/24,30088,vpn,US,GC-852-30088 - GTHost
 178.83.210.0/23,30088,vpn,US,GC-852-30088 - GTHost
 178.93.212.0/24,30088,vpn,US,GC-852-30088 - GTHost
@@ -840,7 +840,6 @@ Prefix,ASN,AddressType,Country,RIPEName
 104.234.190.0/24,62579,vpn,US,VIRTUALSHIELD - VirtualShield LLC
 104.234.219.0/24,62579,vpn,US,VIRTUALSHIELD - VirtualShield LLC
 104.234.253.0/24,62579,vpn,US,VIRTUALSHIELD - VirtualShield LLC
-104.36.226.0/24,62635,vpn,US,WEBISTICS-HOLDINGS-LTD - VPNWholesaler.com
 31.56.99.0/24,62651,vpn,US,"NETPROTECT-DP - Strong Technology, LLC."
 31.56.160.0/24,62651,vpn,US,"NETPROTECT-DP - Strong Technology, LLC."
 36.255.204.0/23,62651,vpn,US,"NETPROTECT-DP - Strong Technology, LLC."
@@ -906,6 +905,7 @@ Prefix,ASN,AddressType,Country,RIPEName
 216.151.191.0/24,62651,vpn,US,"NETPROTECT-DP - Strong Technology, LLC."
 217.216.138.0/24,62651,vpn,US,"NETPROTECT-DP - Strong Technology, LLC."
 217.216.142.0/24,62651,vpn,US,"NETPROTECT-DP - Strong Technology, LLC."
+104.36.226.0/24,62635,vpn,US,WEBISTICS-HOLDINGS-LTD - VPNWholesaler.com
 45.195.89.0/24,63023,vpn,US,AS-GLOBALTELEHOST - GTHost
 72.14.148.0/24,63023,vpn,US,AS-GLOBALTELEHOST - GTHost
 95.134.203.0/24,63023,vpn,US,AS-GLOBALTELEHOST - GTHost
@@ -1664,7 +1664,7 @@ Prefix,ASN,AddressType,Country,RIPEName
 187.40.234.0/23,147049,vpn,AU,PACKETHUBSA-AS-AP - PacketHub S.A.
 187.40.240.0/24,147049,vpn,AU,PACKETHUBSA-AS-AP - PacketHub S.A.
 196.251.65.0/24,149208,vpn,IN,RAKESSEN-AS-IN - RAKESH TELESOFT
-102.129.234.0/24,152698,vpn,BD,ZORN-AS-AP - Zorn Technologies
+102.129.234.0/23,152698,vpn,BD,ZORN-AS-AP - Zorn Technologies
 45.128.130.0/23,197165,vpn,RU,HORIZONVPS-AS Khachatryan Armen Martirosovich
 189.74.106.0/24,197165,vpn,RU,HORIZONVPS-AS Khachatryan Armen Martirosovich
 189.74.114.0/23,197165,vpn,RU,HORIZONVPS-AS Khachatryan Armen Martirosovich
@@ -1875,6 +1875,8 @@ Prefix,ASN,AddressType,Country,RIPEName
 172.111.196.0/24,202656,vpn,EE,XServerCloud XServer OU
 206.123.139.0/24,202656,vpn,EE,XServerCloud XServer OU
 206.123.158.0/24,202656,vpn,EE,XServerCloud XServer OU
+103.210.246.0/23,203120,vpn,US,GTGL Global Telecom Group LLC
+185.144.180.0/22,203120,vpn,US,GTGL Global Telecom Group LLC
 43.225.189.0/24,203020,vpn,IN,HostRoyale HostRoyale Technologies Pvt Ltd
 66.45.17.0/24,203020,vpn,IN,HostRoyale HostRoyale Technologies Pvt Ltd
 66.45.61.0/24,203020,vpn,IN,HostRoyale HostRoyale Technologies Pvt Ltd
@@ -1893,8 +1895,6 @@ Prefix,ASN,AddressType,Country,RIPEName
 185.174.159.0/24,203020,vpn,IN,HostRoyale HostRoyale Technologies Pvt Ltd
 216.177.153.0/24,203020,vpn,IN,HostRoyale HostRoyale Technologies Pvt Ltd
 216.177.154.0/24,203020,vpn,IN,HostRoyale HostRoyale Technologies Pvt Ltd
-103.210.246.0/23,203120,vpn,US,GTGL Global Telecom Group LLC
-185.144.180.0/22,203120,vpn,US,GTGL Global Telecom Group LLC
 89.124.253.0/24,203619,vpn,GI,ivpn IVPN Limited
 77.111.244.0/22,205016,vpn,SE,HERNLABS HERN Labs AB
 2.27.74.0/24,205290,vpn,GB,NAOBOROT-AS NAOBOROT LLP
@@ -2383,7 +2383,6 @@ Prefix,ASN,AddressType,Country,RIPEName
 185.159.157.0/24,209103,vpn,CH,ProtonVPN Proton AG
 185.159.159.0/24,209103,vpn,CH,ProtonVPN Proton AG
 194.126.177.0/24,209103,vpn,CH,ProtonVPN Proton AG
-193.34.232.0/24,209181,vpn,GB,ZENEX5IVE-NL Zenex 5ive Limited
 72.56.42.0/23,209183,vpn,GE,AkhaliNet-as AkhaliNet LLC
 72.56.44.0/23,209183,vpn,GE,AkhaliNet-as AkhaliNet LLC
 72.56.47.0/24,209183,vpn,GE,AkhaliNet-as AkhaliNet LLC
@@ -2407,8 +2406,10 @@ Prefix,ASN,AddressType,Country,RIPEName
 185.196.44.0/24,209183,vpn,GE,AkhaliNet-as AkhaliNet LLC
 193.233.100.0/23,209183,vpn,GE,AkhaliNet-as AkhaliNet LLC
 193.233.228.0/24,209183,vpn,GE,AkhaliNet-as AkhaliNet LLC
+193.34.232.0/24,209181,vpn,GB,ZENEX5IVE-NL Zenex 5ive Limited
 88.214.52.0/24,209734,vpn,GB,STARFALL STARFALL DISTRIBUTION LTD
 94.198.184.0/24,209827,vpn,US,INFOSECVPN-AS Del Andujar
+45.115.27.0/24,209883,vpn,MD,CONTRUST Contrust Solutions S.R.L.
 31.169.123.0/24,209854,vpn,PA,Cyberzonehub Cyberzone S.A.
 45.95.242.0/24,209854,vpn,PA,Cyberzonehub Cyberzone S.A.
 45.139.252.0/23,209854,vpn,PA,Cyberzonehub Cyberzone S.A.
@@ -2480,7 +2481,6 @@ Prefix,ASN,AddressType,Country,RIPEName
 216.246.31.0/24,209854,vpn,PA,Cyberzonehub Cyberzone S.A.
 217.9.244.0/23,209854,vpn,PA,Cyberzonehub Cyberzone S.A.
 217.9.250.0/24,209854,vpn,PA,Cyberzonehub Cyberzone S.A.
-45.115.27.0/24,209883,vpn,MD,CONTRUST Contrust Solutions S.R.L.
 45.221.68.0/24,210387,vpn,GB,GUARDY Guardy Limited
 102.135.91.0/24,210387,vpn,GB,GUARDY Guardy Limited
 102.135.92.0/24,210387,vpn,GB,GUARDY Guardy Limited
