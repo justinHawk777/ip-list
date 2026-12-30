@@ -62,7 +62,6 @@ Prefix,ASN,AddressType,Country,RIPEName
 61.13.160.0/20,174,isp_proxy,US,"COGENT-174 - Cogent Communications, LLC"
 61.16.40.0/21,174,isp_proxy,US,"COGENT-174 - Cogent Communications, LLC"
 64.22.72.0/24,174,isp_proxy,US,"COGENT-174 - Cogent Communications, LLC"
-64.112.92.0/22,174,isp_proxy,US,"COGENT-174 - Cogent Communications, LLC"
 68.164.136.0/24,174,isp_proxy,US,"COGENT-174 - Cogent Communications, LLC"
 69.33.88.0/23,174,isp_proxy,US,"COGENT-174 - Cogent Communications, LLC"
 69.33.137.0/24,174,isp_proxy,US,"COGENT-174 - Cogent Communications, LLC"
@@ -135,7 +134,7 @@ Prefix,ASN,AddressType,Country,RIPEName
 149.51.89.0/24,174,isp_proxy,US,"COGENT-174 - Cogent Communications, LLC"
 149.51.102.0/23,174,isp_proxy,US,"COGENT-174 - Cogent Communications, LLC"
 149.51.106.0/23,174,isp_proxy,US,"COGENT-174 - Cogent Communications, LLC"
-149.52.81.0/24,174,isp_proxy,US,"COGENT-174 - Cogent Communications, LLC"
+149.52.0.0/17,174,isp_proxy,US,"COGENT-174 - Cogent Communications, LLC"
 149.87.143.0/24,174,isp_proxy,US,"COGENT-174 - Cogent Communications, LLC"
 149.87.176.0/23,174,isp_proxy,US,"COGENT-174 - Cogent Communications, LLC"
 149.87.188.0/22,174,isp_proxy,US,"COGENT-174 - Cogent Communications, LLC"
@@ -144,9 +143,8 @@ Prefix,ASN,AddressType,Country,RIPEName
 149.88.222.0/23,174,isp_proxy,US,"COGENT-174 - Cogent Communications, LLC"
 149.100.184.0/21,174,isp_proxy,US,"COGENT-174 - Cogent Communications, LLC"
 149.102.160.0/20,174,isp_proxy,US,"COGENT-174 - Cogent Communications, LLC"
+149.119.32.0/19,174,isp_proxy,US,"COGENT-174 - Cogent Communications, LLC"
 151.240.205.0/24,174,isp_proxy,US,"COGENT-174 - Cogent Communications, LLC"
-151.241.119.0/24,174,isp_proxy,US,"COGENT-174 - Cogent Communications, LLC"
-151.241.122.0/24,174,isp_proxy,US,"COGENT-174 - Cogent Communications, LLC"
 154.3.21.0/24,174,isp_proxy,US,"COGENT-174 - Cogent Communications, LLC"
 154.3.22.0/24,174,isp_proxy,US,"COGENT-174 - Cogent Communications, LLC"
 154.3.52.0/23,174,isp_proxy,US,"COGENT-174 - Cogent Communications, LLC"
@@ -263,8 +261,11 @@ Prefix,ASN,AddressType,Country,RIPEName
 198.33.144.0/24,174,isp_proxy,US,"COGENT-174 - Cogent Communications, LLC"
 198.34.68.0/24,174,isp_proxy,US,"COGENT-174 - Cogent Communications, LLC"
 199.89.3.0/24,174,isp_proxy,US,"COGENT-174 - Cogent Communications, LLC"
+199.235.4.0/23,174,isp_proxy,US,"COGENT-174 - Cogent Communications, LLC"
+199.235.6.0/24,174,isp_proxy,US,"COGENT-174 - Cogent Communications, LLC"
+199.235.8.0/23,174,isp_proxy,US,"COGENT-174 - Cogent Communications, LLC"
+199.235.10.0/24,174,isp_proxy,US,"COGENT-174 - Cogent Communications, LLC"
 202.52.112.0/20,174,isp_proxy,US,"COGENT-174 - Cogent Communications, LLC"
-204.11.144.0/22,174,isp_proxy,US,"COGENT-174 - Cogent Communications, LLC"
 205.161.64.0/19,174,isp_proxy,US,"COGENT-174 - Cogent Communications, LLC"
 208.2.224.0/19,174,isp_proxy,US,"COGENT-174 - Cogent Communications, LLC"
 208.3.128.0/19,174,isp_proxy,US,"COGENT-174 - Cogent Communications, LLC"
@@ -273,9 +274,10 @@ Prefix,ASN,AddressType,Country,RIPEName
 208.8.128.0/19,174,isp_proxy,US,"COGENT-174 - Cogent Communications, LLC"
 208.9.96.0/19,174,isp_proxy,US,"COGENT-174 - Cogent Communications, LLC"
 208.9.224.0/19,174,isp_proxy,US,"COGENT-174 - Cogent Communications, LLC"
-208.64.220.0/22,174,isp_proxy,US,"COGENT-174 - Cogent Communications, LLC"
 212.134.168.0/23,174,isp_proxy,US,"COGENT-174 - Cogent Communications, LLC"
 212.189.32.0/22,174,isp_proxy,US,"COGENT-174 - Cogent Communications, LLC"
+212.189.52.0/23,174,isp_proxy,US,"COGENT-174 - Cogent Communications, LLC"
+212.189.108.0/23,174,isp_proxy,US,"COGENT-174 - Cogent Communications, LLC"
 213.145.66.0/24,174,isp_proxy,US,"COGENT-174 - Cogent Communications, LLC"
 213.145.89.0/24,174,isp_proxy,US,"COGENT-174 - Cogent Communications, LLC"
 213.178.143.0/24,174,isp_proxy,US,"COGENT-174 - Cogent Communications, LLC"
@@ -472,7 +474,7 @@ Prefix,ASN,AddressType,Country,RIPEName
 38.213.96.0/20,984,isp_proxy,US,OWS-NETWORK - OCTOPUS WEB SOLUTION INC
 38.213.112.0/22,984,isp_proxy,US,OWS-NETWORK - OCTOPUS WEB SOLUTION INC
 38.213.117.0/24,984,isp_proxy,US,OWS-NETWORK - OCTOPUS WEB SOLUTION INC
-38.213.119.0/24,984,isp_proxy,US,OWS-NETWORK - OCTOPUS WEB SOLUTION INC
+38.213.118.0/23,984,isp_proxy,US,OWS-NETWORK - OCTOPUS WEB SOLUTION INC
 38.213.120.0/24,984,isp_proxy,US,OWS-NETWORK - OCTOPUS WEB SOLUTION INC
 38.213.128.0/20,984,isp_proxy,US,OWS-NETWORK - OCTOPUS WEB SOLUTION INC
 38.213.144.0/21,984,isp_proxy,US,OWS-NETWORK - OCTOPUS WEB SOLUTION INC
@@ -652,6 +654,28 @@ Prefix,ASN,AddressType,Country,RIPEName
 207.230.113.0/24,1299,isp_proxy,SE,TWELVE99 Arelion Sweden AB
 207.230.114.0/24,1299,isp_proxy,SE,TWELVE99 Arelion Sweden AB
 217.74.19.0/24,1299,isp_proxy,SE,TWELVE99 Arelion Sweden AB
+149.18.0.0/24,2516,isp_proxy,JP,KDDI - KDDI CORPORATION
+149.18.16.0/24,2516,isp_proxy,JP,KDDI - KDDI CORPORATION
+149.18.60.0/23,2516,isp_proxy,JP,KDDI - KDDI CORPORATION
+149.18.84.0/24,2516,isp_proxy,JP,KDDI - KDDI CORPORATION
+149.18.88.0/24,2516,isp_proxy,JP,KDDI - KDDI CORPORATION
+149.18.92.0/24,2516,isp_proxy,JP,KDDI - KDDI CORPORATION
+149.18.95.0/24,2516,isp_proxy,JP,KDDI - KDDI CORPORATION
+149.18.124.0/23,2516,isp_proxy,JP,KDDI - KDDI CORPORATION
+149.18.240.0/24,2516,isp_proxy,JP,KDDI - KDDI CORPORATION
+149.18.242.0/24,2516,isp_proxy,JP,KDDI - KDDI CORPORATION
+149.18.244.0/24,2516,isp_proxy,JP,KDDI - KDDI CORPORATION
+149.18.254.0/24,2516,isp_proxy,JP,KDDI - KDDI CORPORATION
+149.57.60.0/24,2516,isp_proxy,JP,KDDI - KDDI CORPORATION
+149.57.130.0/24,2516,isp_proxy,JP,KDDI - KDDI CORPORATION
+149.57.138.0/24,2516,isp_proxy,JP,KDDI - KDDI CORPORATION
+149.57.192.0/24,2516,isp_proxy,JP,KDDI - KDDI CORPORATION
+149.57.194.0/24,2516,isp_proxy,JP,KDDI - KDDI CORPORATION
+149.57.200.0/24,2516,isp_proxy,JP,KDDI - KDDI CORPORATION
+149.57.202.0/24,2516,isp_proxy,JP,KDDI - KDDI CORPORATION
+149.57.206.0/24,2516,isp_proxy,JP,KDDI - KDDI CORPORATION
+173.239.192.0/24,2516,isp_proxy,JP,KDDI - KDDI CORPORATION
+173.239.210.0/24,2516,isp_proxy,JP,KDDI - KDDI CORPORATION
 14.137.235.0/24,2497,isp_proxy,JP,IIJ - Internet Initiative Japan Inc.
 14.137.243.0/24,2497,isp_proxy,JP,IIJ - Internet Initiative Japan Inc.
 23.159.40.0/24,2497,isp_proxy,JP,IIJ - Internet Initiative Japan Inc.
@@ -720,28 +744,6 @@ Prefix,ASN,AddressType,Country,RIPEName
 217.216.174.0/24,2497,isp_proxy,JP,IIJ - Internet Initiative Japan Inc.
 217.217.83.0/24,2497,isp_proxy,JP,IIJ - Internet Initiative Japan Inc.
 217.217.90.0/24,2497,isp_proxy,JP,IIJ - Internet Initiative Japan Inc.
-149.18.0.0/24,2516,isp_proxy,JP,KDDI - KDDI CORPORATION
-149.18.16.0/24,2516,isp_proxy,JP,KDDI - KDDI CORPORATION
-149.18.60.0/23,2516,isp_proxy,JP,KDDI - KDDI CORPORATION
-149.18.84.0/24,2516,isp_proxy,JP,KDDI - KDDI CORPORATION
-149.18.88.0/24,2516,isp_proxy,JP,KDDI - KDDI CORPORATION
-149.18.92.0/24,2516,isp_proxy,JP,KDDI - KDDI CORPORATION
-149.18.95.0/24,2516,isp_proxy,JP,KDDI - KDDI CORPORATION
-149.18.124.0/23,2516,isp_proxy,JP,KDDI - KDDI CORPORATION
-149.18.240.0/24,2516,isp_proxy,JP,KDDI - KDDI CORPORATION
-149.18.242.0/24,2516,isp_proxy,JP,KDDI - KDDI CORPORATION
-149.18.244.0/24,2516,isp_proxy,JP,KDDI - KDDI CORPORATION
-149.18.254.0/24,2516,isp_proxy,JP,KDDI - KDDI CORPORATION
-149.57.60.0/24,2516,isp_proxy,JP,KDDI - KDDI CORPORATION
-149.57.130.0/24,2516,isp_proxy,JP,KDDI - KDDI CORPORATION
-149.57.138.0/24,2516,isp_proxy,JP,KDDI - KDDI CORPORATION
-149.57.192.0/24,2516,isp_proxy,JP,KDDI - KDDI CORPORATION
-149.57.194.0/24,2516,isp_proxy,JP,KDDI - KDDI CORPORATION
-149.57.200.0/24,2516,isp_proxy,JP,KDDI - KDDI CORPORATION
-149.57.202.0/24,2516,isp_proxy,JP,KDDI - KDDI CORPORATION
-149.57.206.0/24,2516,isp_proxy,JP,KDDI - KDDI CORPORATION
-173.239.192.0/24,2516,isp_proxy,JP,KDDI - KDDI CORPORATION
-173.239.210.0/24,2516,isp_proxy,JP,KDDI - KDDI CORPORATION
 2.216.208.0/20,2856,isp_proxy,GB,BT-UK-AS British Telecommunications Limited
 5.35.192.0/21,2856,isp_proxy,GB,BT-UK-AS British Telecommunications Limited
 9.151.0.0/19,2856,isp_proxy,GB,BT-UK-AS British Telecommunications Limited
@@ -1077,6 +1079,7 @@ Prefix,ASN,AddressType,Country,RIPEName
 45.139.44.0/22,2914,isp_proxy,US,"NTT-DATA-2914 - NTT America, Inc."
 45.145.176.0/22,2914,isp_proxy,US,"NTT-DATA-2914 - NTT America, Inc."
 45.149.6.0/24,2914,isp_proxy,US,"NTT-DATA-2914 - NTT America, Inc."
+45.158.59.0/24,2914,isp_proxy,US,"NTT-DATA-2914 - NTT America, Inc."
 45.192.244.0/24,2914,isp_proxy,US,"NTT-DATA-2914 - NTT America, Inc."
 45.201.12.0/22,2914,isp_proxy,US,"NTT-DATA-2914 - NTT America, Inc."
 45.202.112.0/24,2914,isp_proxy,US,"NTT-DATA-2914 - NTT America, Inc."
@@ -1201,6 +1204,7 @@ Prefix,ASN,AddressType,Country,RIPEName
 78.235.64.0/18,2914,isp_proxy,US,"NTT-DATA-2914 - NTT America, Inc."
 78.235.128.0/17,2914,isp_proxy,US,"NTT-DATA-2914 - NTT America, Inc."
 79.135.141.0/24,2914,isp_proxy,US,"NTT-DATA-2914 - NTT America, Inc."
+79.180.189.0/24,2914,isp_proxy,US,"NTT-DATA-2914 - NTT America, Inc."
 79.182.74.0/24,2914,isp_proxy,US,"NTT-DATA-2914 - NTT America, Inc."
 79.182.236.0/24,2914,isp_proxy,US,"NTT-DATA-2914 - NTT America, Inc."
 79.182.239.0/24,2914,isp_proxy,US,"NTT-DATA-2914 - NTT America, Inc."
@@ -1249,7 +1253,7 @@ Prefix,ASN,AddressType,Country,RIPEName
 87.84.77.0/24,2914,isp_proxy,US,"NTT-DATA-2914 - NTT America, Inc."
 87.84.216.0/23,2914,isp_proxy,US,"NTT-DATA-2914 - NTT America, Inc."
 87.84.238.0/24,2914,isp_proxy,US,"NTT-DATA-2914 - NTT America, Inc."
-87.246.8.0/23,2914,isp_proxy,US,"NTT-DATA-2914 - NTT America, Inc."
+87.246.8.0/24,2914,isp_proxy,US,"NTT-DATA-2914 - NTT America, Inc."
 88.148.24.0/23,2914,isp_proxy,US,"NTT-DATA-2914 - NTT America, Inc."
 88.148.29.0/24,2914,isp_proxy,US,"NTT-DATA-2914 - NTT America, Inc."
 88.148.54.0/24,2914,isp_proxy,US,"NTT-DATA-2914 - NTT America, Inc."
@@ -1412,6 +1416,7 @@ Prefix,ASN,AddressType,Country,RIPEName
 108.165.70.0/24,2914,isp_proxy,US,"NTT-DATA-2914 - NTT America, Inc."
 108.165.84.0/24,2914,isp_proxy,US,"NTT-DATA-2914 - NTT America, Inc."
 108.165.228.0/24,2914,isp_proxy,US,"NTT-DATA-2914 - NTT America, Inc."
+109.65.181.0/24,2914,isp_proxy,US,"NTT-DATA-2914 - NTT America, Inc."
 109.66.26.0/23,2914,isp_proxy,US,"NTT-DATA-2914 - NTT America, Inc."
 109.234.220.0/23,2914,isp_proxy,US,"NTT-DATA-2914 - NTT America, Inc."
 113.20.40.0/22,2914,isp_proxy,US,"NTT-DATA-2914 - NTT America, Inc."
@@ -1879,6 +1884,7 @@ Prefix,ASN,AddressType,Country,RIPEName
 38.244.114.0/23,3257,isp_proxy,US,GTT-BACKBONE GTT Communications Inc.
 38.244.121.0/24,3257,isp_proxy,US,GTT-BACKBONE GTT Communications Inc.
 38.244.126.0/24,3257,isp_proxy,US,GTT-BACKBONE GTT Communications Inc.
+45.12.83.0/24,3257,isp_proxy,US,GTT-BACKBONE GTT Communications Inc.
 45.38.206.0/24,3257,isp_proxy,US,GTT-BACKBONE GTT Communications Inc.
 45.38.234.0/24,3257,isp_proxy,US,GTT-BACKBONE GTT Communications Inc.
 45.39.66.0/24,3257,isp_proxy,US,GTT-BACKBONE GTT Communications Inc.
@@ -1929,6 +1935,7 @@ Prefix,ASN,AddressType,Country,RIPEName
 50.114.188.0/24,3257,isp_proxy,US,GTT-BACKBONE GTT Communications Inc.
 50.114.232.0/24,3257,isp_proxy,US,GTT-BACKBONE GTT Communications Inc.
 50.114.239.0/24,3257,isp_proxy,US,GTT-BACKBONE GTT Communications Inc.
+62.132.116.0/23,3257,isp_proxy,US,GTT-BACKBONE GTT Communications Inc.
 64.7.10.0/24,3257,isp_proxy,US,GTT-BACKBONE GTT Communications Inc.
 64.32.176.0/23,3257,isp_proxy,US,GTT-BACKBONE GTT Communications Inc.
 64.32.188.0/23,3257,isp_proxy,US,GTT-BACKBONE GTT Communications Inc.
@@ -2200,6 +2207,7 @@ Prefix,ASN,AddressType,Country,RIPEName
 79.176.64.0/24,3257,isp_proxy,US,GTT-BACKBONE GTT Communications Inc.
 79.176.110.0/24,3257,isp_proxy,US,GTT-BACKBONE GTT Communications Inc.
 79.176.112.0/24,3257,isp_proxy,US,GTT-BACKBONE GTT Communications Inc.
+79.183.116.0/24,3257,isp_proxy,US,GTT-BACKBONE GTT Communications Inc.
 80.76.48.0/24,3257,isp_proxy,US,GTT-BACKBONE GTT Communications Inc.
 80.173.192.0/21,3257,isp_proxy,US,GTT-BACKBONE GTT Communications Inc.
 80.173.232.0/21,3257,isp_proxy,US,GTT-BACKBONE GTT Communications Inc.
@@ -2234,7 +2242,6 @@ Prefix,ASN,AddressType,Country,RIPEName
 84.75.60.0/24,3257,isp_proxy,US,GTT-BACKBONE GTT Communications Inc.
 84.75.66.0/24,3257,isp_proxy,US,GTT-BACKBONE GTT Communications Inc.
 84.75.79.0/24,3257,isp_proxy,US,GTT-BACKBONE GTT Communications Inc.
-84.75.160.0/24,3257,isp_proxy,US,GTT-BACKBONE GTT Communications Inc.
 84.234.48.0/21,3257,isp_proxy,US,GTT-BACKBONE GTT Communications Inc.
 84.234.60.0/22,3257,isp_proxy,US,GTT-BACKBONE GTT Communications Inc.
 84.238.176.0/23,3257,isp_proxy,US,GTT-BACKBONE GTT Communications Inc.
@@ -2326,6 +2333,7 @@ Prefix,ASN,AddressType,Country,RIPEName
 108.186.230.0/24,3257,isp_proxy,US,GTT-BACKBONE GTT Communications Inc.
 109.66.51.0/24,3257,isp_proxy,US,GTT-BACKBONE GTT Communications Inc.
 109.66.54.0/24,3257,isp_proxy,US,GTT-BACKBONE GTT Communications Inc.
+109.66.176.0/24,3257,isp_proxy,US,GTT-BACKBONE GTT Communications Inc.
 109.174.139.0/24,3257,isp_proxy,US,GTT-BACKBONE GTT Communications Inc.
 109.174.167.0/24,3257,isp_proxy,US,GTT-BACKBONE GTT Communications Inc.
 109.174.207.0/24,3257,isp_proxy,US,GTT-BACKBONE GTT Communications Inc.
@@ -2943,7 +2951,6 @@ Prefix,ASN,AddressType,Country,RIPEName
 151.242.93.0/24,3320,isp_proxy,DE,DTAG Deutsche Telekom AG
 151.242.94.0/24,3320,isp_proxy,DE,DTAG Deutsche Telekom AG
 151.242.98.0/24,3320,isp_proxy,DE,DTAG Deutsche Telekom AG
-151.242.100.0/24,3320,isp_proxy,DE,DTAG Deutsche Telekom AG
 151.242.107.0/24,3320,isp_proxy,DE,DTAG Deutsche Telekom AG
 151.242.109.0/24,3320,isp_proxy,DE,DTAG Deutsche Telekom AG
 151.242.113.0/24,3320,isp_proxy,DE,DTAG Deutsche Telekom AG
@@ -3580,23 +3587,54 @@ Prefix,ASN,AddressType,Country,RIPEName
 208.29.96.0/19,4637,isp_proxy,HK,ASN-TELSTRA-GLOBAL - Telstra Global
 208.30.128.0/19,4637,isp_proxy,HK,ASN-TELSTRA-GLOBAL - Telstra Global
 202.156.27.0/24,4657,isp_proxy,SG,STARHUB-INTERNET - StarHub Ltd
+163.171.65.0/24,4775,isp_proxy,PH,GLOBE-TELECOM-AS - Globe Telecoms
 202.69.94.0/24,4760,isp_proxy,HK,HKTIMS-AP - HKT Limited
 202.85.116.0/24,4760,isp_proxy,HK,HKTIMS-AP - HKT Limited
 202.85.124.0/24,4760,isp_proxy,HK,HKTIMS-AP - HKT Limited
 202.131.45.0/24,4760,isp_proxy,HK,HKTIMS-AP - HKT Limited
 220.241.163.0/24,4760,isp_proxy,HK,HKTIMS-AP - HKT Limited
 220.241.164.0/24,4760,isp_proxy,HK,HKTIMS-AP - HKT Limited
-163.171.65.0/24,4775,isp_proxy,PH,GLOBE-TELECOM-AS - Globe Telecoms
 45.123.102.0/23,4788,isp_proxy,MY,TTSSB-MY - TM TECHNOLOGY SERVICES SDN. BHD.
 103.9.148.0/24,4788,isp_proxy,MY,TTSSB-MY - TM TECHNOLOGY SERVICES SDN. BHD.
 103.9.151.0/24,4788,isp_proxy,MY,TTSSB-MY - TM TECHNOLOGY SERVICES SDN. BHD.
 103.168.104.0/24,4788,isp_proxy,MY,TTSSB-MY - TM TECHNOLOGY SERVICES SDN. BHD.
 59.163.211.0/24,4755,isp_proxy,IN,TATACOMM-AS - TATA Communications formerly VSNL is Leading ISP
 203.200.33.0/24,4755,isp_proxy,IN,TATACOMM-AS - TATA Communications formerly VSNL is Leading ISP
+13.143.84.0/22,4826,isp_proxy,AU,VOCUS-BACKBONE-AS - Vocus Connect International Backbone
+40.27.160.0/22,4826,isp_proxy,AU,VOCUS-BACKBONE-AS - Vocus Connect International Backbone
+40.27.196.0/22,4826,isp_proxy,AU,VOCUS-BACKBONE-AS - Vocus Connect International Backbone
+45.42.47.0/24,4826,isp_proxy,AU,VOCUS-BACKBONE-AS - Vocus Connect International Backbone
+72.244.140.0/22,4826,isp_proxy,AU,VOCUS-BACKBONE-AS - Vocus Connect International Backbone
+72.244.148.0/22,4826,isp_proxy,AU,VOCUS-BACKBONE-AS - Vocus Connect International Backbone
+103.170.238.0/23,4826,isp_proxy,AU,VOCUS-BACKBONE-AS - Vocus Connect International Backbone
+104.164.112.0/24,4826,isp_proxy,AU,VOCUS-BACKBONE-AS - Vocus Connect International Backbone
+104.164.125.0/24,4826,isp_proxy,AU,VOCUS-BACKBONE-AS - Vocus Connect International Backbone
+104.165.160.0/24,4826,isp_proxy,AU,VOCUS-BACKBONE-AS - Vocus Connect International Backbone
+104.165.162.0/24,4826,isp_proxy,AU,VOCUS-BACKBONE-AS - Vocus Connect International Backbone
+104.165.164.0/23,4826,isp_proxy,AU,VOCUS-BACKBONE-AS - Vocus Connect International Backbone
+104.165.167.0/24,4826,isp_proxy,AU,VOCUS-BACKBONE-AS - Vocus Connect International Backbone
+104.165.170.0/24,4826,isp_proxy,AU,VOCUS-BACKBONE-AS - Vocus Connect International Backbone
+104.165.172.0/24,4826,isp_proxy,AU,VOCUS-BACKBONE-AS - Vocus Connect International Backbone
+104.165.183.0/24,4826,isp_proxy,AU,VOCUS-BACKBONE-AS - Vocus Connect International Backbone
+104.165.208.0/24,4826,isp_proxy,AU,VOCUS-BACKBONE-AS - Vocus Connect International Backbone
+104.165.212.0/24,4826,isp_proxy,AU,VOCUS-BACKBONE-AS - Vocus Connect International Backbone
+108.165.194.0/23,4826,isp_proxy,AU,VOCUS-BACKBONE-AS - Vocus Connect International Backbone
+122.8.32.0/22,4826,isp_proxy,AU,VOCUS-BACKBONE-AS - Vocus Connect International Backbone
+128.241.84.0/22,4826,isp_proxy,AU,VOCUS-BACKBONE-AS - Vocus Connect International Backbone
+165.49.210.0/24,4826,isp_proxy,AU,VOCUS-BACKBONE-AS - Vocus Connect International Backbone
+175.29.0.0/22,4826,isp_proxy,AU,VOCUS-BACKBONE-AS - Vocus Connect International Backbone
+175.29.24.0/22,4826,isp_proxy,AU,VOCUS-BACKBONE-AS - Vocus Connect International Backbone
+178.210.240.0/22,4826,isp_proxy,AU,VOCUS-BACKBONE-AS - Vocus Connect International Backbone
+178.210.252.0/23,4826,isp_proxy,AU,VOCUS-BACKBONE-AS - Vocus Connect International Backbone
+193.30.101.0/24,4826,isp_proxy,AU,VOCUS-BACKBONE-AS - Vocus Connect International Backbone
+209.107.88.0/21,4826,isp_proxy,AU,VOCUS-BACKBONE-AS - Vocus Connect International Backbone
+212.69.0.0/24,4826,isp_proxy,AU,VOCUS-BACKBONE-AS - Vocus Connect International Backbone
+216.185.44.0/24,4826,isp_proxy,AU,VOCUS-BACKBONE-AS - Vocus Connect International Backbone
+216.185.61.0/24,4826,isp_proxy,AU,VOCUS-BACKBONE-AS - Vocus Connect International Backbone
+216.247.100.0/24,4826,isp_proxy,AU,VOCUS-BACKBONE-AS - Vocus Connect International Backbone
 9.233.32.0/20,4766,isp_proxy,KR,KIXS-AS-KR-KR - Korea Telecom
 13.143.88.0/21,4766,isp_proxy,KR,KIXS-AS-KR-KR - Korea Telecom
 13.143.96.0/22,4766,isp_proxy,KR,KIXS-AS-KR-KR - Korea Telecom
-16.216.128.0/23,4766,isp_proxy,KR,KIXS-AS-KR-KR - Korea Telecom
 23.26.110.0/24,4766,isp_proxy,KR,KIXS-AS-KR-KR - Korea Telecom
 23.26.120.0/24,4766,isp_proxy,KR,KIXS-AS-KR-KR - Korea Telecom
 23.26.138.0/24,4766,isp_proxy,KR,KIXS-AS-KR-KR - Korea Telecom
@@ -3617,7 +3655,6 @@ Prefix,ASN,AddressType,Country,RIPEName
 51.194.120.0/23,4766,isp_proxy,KR,KIXS-AS-KR-KR - Korea Telecom
 51.194.152.0/24,4766,isp_proxy,KR,KIXS-AS-KR-KR - Korea Telecom
 51.241.10.0/23,4766,isp_proxy,KR,KIXS-AS-KR-KR - Korea Telecom
-51.241.138.0/23,4766,isp_proxy,KR,KIXS-AS-KR-KR - Korea Telecom
 51.241.199.0/24,4766,isp_proxy,KR,KIXS-AS-KR-KR - Korea Telecom
 61.251.188.0/24,4766,isp_proxy,KR,KIXS-AS-KR-KR - Korea Telecom
 64.81.172.0/23,4766,isp_proxy,KR,KIXS-AS-KR-KR - Korea Telecom
@@ -3687,7 +3724,6 @@ Prefix,ASN,AddressType,Country,RIPEName
 101.53.81.0/24,4766,isp_proxy,KR,KIXS-AS-KR-KR - Korea Telecom
 101.53.88.0/24,4766,isp_proxy,KR,KIXS-AS-KR-KR - Korea Telecom
 102.215.229.0/24,4766,isp_proxy,KR,KIXS-AS-KR-KR - Korea Telecom
-104.140.8.0/23,4766,isp_proxy,KR,KIXS-AS-KR-KR - Korea Telecom
 104.253.103.0/24,4766,isp_proxy,KR,KIXS-AS-KR-KR - Korea Telecom
 104.253.127.0/24,4766,isp_proxy,KR,KIXS-AS-KR-KR - Korea Telecom
 109.65.16.0/23,4766,isp_proxy,KR,KIXS-AS-KR-KR - Korea Telecom
@@ -3732,11 +3768,9 @@ Prefix,ASN,AddressType,Country,RIPEName
 188.220.0.0/23,4766,isp_proxy,KR,KIXS-AS-KR-KR - Korea Telecom
 188.220.140.0/23,4766,isp_proxy,KR,KIXS-AS-KR-KR - Korea Telecom
 188.221.88.0/22,4766,isp_proxy,KR,KIXS-AS-KR-KR - Korea Telecom
-192.25.110.0/23,4766,isp_proxy,KR,KIXS-AS-KR-KR - Korea Telecom
 192.48.206.0/23,4766,isp_proxy,KR,KIXS-AS-KR-KR - Korea Telecom
 192.100.68.0/24,4766,isp_proxy,KR,KIXS-AS-KR-KR - Korea Telecom
 192.120.124.0/23,4766,isp_proxy,KR,KIXS-AS-KR-KR - Korea Telecom
-192.120.210.0/23,4766,isp_proxy,KR,KIXS-AS-KR-KR - Korea Telecom
 192.170.106.0/23,4766,isp_proxy,KR,KIXS-AS-KR-KR - Korea Telecom
 195.86.238.0/24,4766,isp_proxy,KR,KIXS-AS-KR-KR - Korea Telecom
 195.172.206.0/23,4766,isp_proxy,KR,KIXS-AS-KR-KR - Korea Telecom
@@ -3746,38 +3780,17 @@ Prefix,ASN,AddressType,Country,RIPEName
 212.74.36.0/23,4766,isp_proxy,KR,KIXS-AS-KR-KR - Korea Telecom
 212.189.36.0/24,4766,isp_proxy,KR,KIXS-AS-KR-KR - Korea Telecom
 216.183.252.0/23,4766,isp_proxy,KR,KIXS-AS-KR-KR - Korea Telecom
-13.143.84.0/22,4826,isp_proxy,AU,VOCUS-BACKBONE-AS - Vocus Connect International Backbone
-40.27.160.0/22,4826,isp_proxy,AU,VOCUS-BACKBONE-AS - Vocus Connect International Backbone
-40.27.196.0/22,4826,isp_proxy,AU,VOCUS-BACKBONE-AS - Vocus Connect International Backbone
-45.42.47.0/24,4826,isp_proxy,AU,VOCUS-BACKBONE-AS - Vocus Connect International Backbone
-72.244.140.0/22,4826,isp_proxy,AU,VOCUS-BACKBONE-AS - Vocus Connect International Backbone
-72.244.148.0/22,4826,isp_proxy,AU,VOCUS-BACKBONE-AS - Vocus Connect International Backbone
-103.170.238.0/23,4826,isp_proxy,AU,VOCUS-BACKBONE-AS - Vocus Connect International Backbone
-104.164.112.0/24,4826,isp_proxy,AU,VOCUS-BACKBONE-AS - Vocus Connect International Backbone
-104.164.125.0/24,4826,isp_proxy,AU,VOCUS-BACKBONE-AS - Vocus Connect International Backbone
-104.165.160.0/24,4826,isp_proxy,AU,VOCUS-BACKBONE-AS - Vocus Connect International Backbone
-104.165.162.0/24,4826,isp_proxy,AU,VOCUS-BACKBONE-AS - Vocus Connect International Backbone
-104.165.164.0/23,4826,isp_proxy,AU,VOCUS-BACKBONE-AS - Vocus Connect International Backbone
-104.165.167.0/24,4826,isp_proxy,AU,VOCUS-BACKBONE-AS - Vocus Connect International Backbone
-104.165.170.0/24,4826,isp_proxy,AU,VOCUS-BACKBONE-AS - Vocus Connect International Backbone
-104.165.172.0/24,4826,isp_proxy,AU,VOCUS-BACKBONE-AS - Vocus Connect International Backbone
-104.165.183.0/24,4826,isp_proxy,AU,VOCUS-BACKBONE-AS - Vocus Connect International Backbone
-104.165.208.0/24,4826,isp_proxy,AU,VOCUS-BACKBONE-AS - Vocus Connect International Backbone
-104.165.212.0/24,4826,isp_proxy,AU,VOCUS-BACKBONE-AS - Vocus Connect International Backbone
-108.165.194.0/23,4826,isp_proxy,AU,VOCUS-BACKBONE-AS - Vocus Connect International Backbone
-122.8.32.0/22,4826,isp_proxy,AU,VOCUS-BACKBONE-AS - Vocus Connect International Backbone
-128.241.84.0/22,4826,isp_proxy,AU,VOCUS-BACKBONE-AS - Vocus Connect International Backbone
-165.49.210.0/24,4826,isp_proxy,AU,VOCUS-BACKBONE-AS - Vocus Connect International Backbone
-175.29.0.0/22,4826,isp_proxy,AU,VOCUS-BACKBONE-AS - Vocus Connect International Backbone
-175.29.24.0/22,4826,isp_proxy,AU,VOCUS-BACKBONE-AS - Vocus Connect International Backbone
-178.210.240.0/22,4826,isp_proxy,AU,VOCUS-BACKBONE-AS - Vocus Connect International Backbone
-178.210.252.0/23,4826,isp_proxy,AU,VOCUS-BACKBONE-AS - Vocus Connect International Backbone
-193.30.101.0/24,4826,isp_proxy,AU,VOCUS-BACKBONE-AS - Vocus Connect International Backbone
-209.107.88.0/21,4826,isp_proxy,AU,VOCUS-BACKBONE-AS - Vocus Connect International Backbone
-212.69.0.0/24,4826,isp_proxy,AU,VOCUS-BACKBONE-AS - Vocus Connect International Backbone
-216.185.44.0/24,4826,isp_proxy,AU,VOCUS-BACKBONE-AS - Vocus Connect International Backbone
-216.185.61.0/24,4826,isp_proxy,AU,VOCUS-BACKBONE-AS - Vocus Connect International Backbone
-216.247.100.0/24,4826,isp_proxy,AU,VOCUS-BACKBONE-AS - Vocus Connect International Backbone
+45.43.168.0/22,5089,isp_proxy,GB,NTL Virgin Media Limited
+45.67.196.0/22,5089,isp_proxy,GB,NTL Virgin Media Limited
+64.137.0.0/21,5089,isp_proxy,GB,NTL Virgin Media Limited
+82.26.0.0/18,5089,isp_proxy,GB,NTL Virgin Media Limited
+83.147.56.0/22,5089,isp_proxy,GB,NTL Virgin Media Limited
+104.239.68.0/22,5089,isp_proxy,GB,NTL Virgin Media Limited
+104.239.120.0/22,5089,isp_proxy,GB,NTL Virgin Media Limited
+139.190.224.0/21,5089,isp_proxy,GB,NTL Virgin Media Limited
+139.190.232.0/23,5089,isp_proxy,GB,NTL Virgin Media Limited
+198.84.16.0/20,5089,isp_proxy,GB,NTL Virgin Media Limited
+198.87.112.0/20,5089,isp_proxy,GB,NTL Virgin Media Limited
 2.58.168.0/23,5065,isp_proxy,US,BUNNY-COMMUNICATIONS-GLOBAL - Bunny Communications
 23.26.101.0/24,5065,isp_proxy,US,BUNNY-COMMUNICATIONS-GLOBAL - Bunny Communications
 23.26.113.0/24,5065,isp_proxy,US,BUNNY-COMMUNICATIONS-GLOBAL - Bunny Communications
@@ -4218,17 +4231,6 @@ Prefix,ASN,AddressType,Country,RIPEName
 217.147.165.0/24,5065,isp_proxy,US,BUNNY-COMMUNICATIONS-GLOBAL - Bunny Communications
 217.217.29.0/24,5065,isp_proxy,US,BUNNY-COMMUNICATIONS-GLOBAL - Bunny Communications
 223.29.136.0/22,5065,isp_proxy,US,BUNNY-COMMUNICATIONS-GLOBAL - Bunny Communications
-45.43.168.0/22,5089,isp_proxy,GB,NTL Virgin Media Limited
-45.67.196.0/22,5089,isp_proxy,GB,NTL Virgin Media Limited
-64.137.0.0/21,5089,isp_proxy,GB,NTL Virgin Media Limited
-82.26.0.0/18,5089,isp_proxy,GB,NTL Virgin Media Limited
-83.147.56.0/22,5089,isp_proxy,GB,NTL Virgin Media Limited
-104.239.68.0/22,5089,isp_proxy,GB,NTL Virgin Media Limited
-104.239.120.0/22,5089,isp_proxy,GB,NTL Virgin Media Limited
-139.190.224.0/21,5089,isp_proxy,GB,NTL Virgin Media Limited
-139.190.232.0/23,5089,isp_proxy,GB,NTL Virgin Media Limited
-198.84.16.0/20,5089,isp_proxy,GB,NTL Virgin Media Limited
-198.87.112.0/20,5089,isp_proxy,GB,NTL Virgin Media Limited
 2.216.28.0/22,5511,isp_proxy,FR,Opentransit Orange S.A.
 2.216.32.0/22,5511,isp_proxy,FR,Opentransit Orange S.A.
 2.216.120.0/22,5511,isp_proxy,FR,Opentransit Orange S.A.
@@ -4711,8 +4713,6 @@ Prefix,ASN,AddressType,Country,RIPEName
 178.93.204.0/22,5511,isp_proxy,FR,Opentransit Orange S.A.
 178.94.162.0/24,5511,isp_proxy,FR,Opentransit Orange S.A.
 178.95.64.0/22,5511,isp_proxy,FR,Opentransit Orange S.A.
-178.210.244.0/24,5511,isp_proxy,FR,Opentransit Orange S.A.
-178.210.254.0/23,5511,isp_proxy,FR,Opentransit Orange S.A.
 178.239.205.0/24,5511,isp_proxy,FR,Opentransit Orange S.A.
 178.254.150.0/24,5511,isp_proxy,FR,Opentransit Orange S.A.
 179.61.198.0/24,5511,isp_proxy,FR,Opentransit Orange S.A.
@@ -6053,7 +6053,6 @@ Prefix,ASN,AddressType,Country,RIPEName
 82.24.36.0/22,6079,isp_proxy,US,RCN-AS - RCN
 82.27.24.0/21,6079,isp_proxy,US,RCN-AS - RCN
 82.27.48.0/20,6079,isp_proxy,US,RCN-AS - RCN
-82.27.136.0/21,6079,isp_proxy,US,RCN-AS - RCN
 82.27.144.0/20,6079,isp_proxy,US,RCN-AS - RCN
 82.29.30.0/23,6079,isp_proxy,US,RCN-AS - RCN
 82.29.144.0/22,6079,isp_proxy,US,RCN-AS - RCN
@@ -6777,7 +6776,6 @@ Prefix,ASN,AddressType,Country,RIPEName
 198.14.16.0/20,6079,isp_proxy,US,RCN-AS - RCN
 198.20.148.0/22,6079,isp_proxy,US,RCN-AS - RCN
 198.21.82.0/23,6079,isp_proxy,US,RCN-AS - RCN
-198.29.67.0/24,6079,isp_proxy,US,RCN-AS - RCN
 198.29.96.0/19,6079,isp_proxy,US,RCN-AS - RCN
 198.65.160.0/19,6079,isp_proxy,US,RCN-AS - RCN
 198.134.26.0/23,6079,isp_proxy,US,RCN-AS - RCN
@@ -6926,6 +6924,7 @@ Prefix,ASN,AddressType,Country,RIPEName
 136.0.226.0/24,6282,isp_proxy,US,FONL-6282 - Fiber Optical Network LLC
 139.177.148.0/23,6282,isp_proxy,US,FONL-6282 - Fiber Optical Network LLC
 139.177.155.0/24,6282,isp_proxy,US,FONL-6282 - Fiber Optical Network LLC
+141.140.6.0/24,6282,isp_proxy,US,FONL-6282 - Fiber Optical Network LLC
 143.109.40.0/22,6282,isp_proxy,US,FONL-6282 - Fiber Optical Network LLC
 143.203.176.0/22,6282,isp_proxy,US,FONL-6282 - Fiber Optical Network LLC
 144.225.102.0/24,6282,isp_proxy,US,FONL-6282 - Fiber Optical Network LLC
@@ -7078,6 +7077,8 @@ Prefix,ASN,AddressType,Country,RIPEName
 96.62.185.0/24,6762,isp_proxy,IT,SEABONE-NET TELECOM ITALIA SPARKLE S.p.A.
 96.62.186.0/23,6762,isp_proxy,IT,SEABONE-NET TELECOM ITALIA SPARKLE S.p.A.
 96.62.192.0/24,6762,isp_proxy,IT,SEABONE-NET TELECOM ITALIA SPARKLE S.p.A.
+101.63.0.0/20,6762,isp_proxy,IT,SEABONE-NET TELECOM ITALIA SPARKLE S.p.A.
+101.63.16.0/21,6762,isp_proxy,IT,SEABONE-NET TELECOM ITALIA SPARKLE S.p.A.
 103.17.201.0/24,6762,isp_proxy,IT,SEABONE-NET TELECOM ITALIA SPARKLE S.p.A.
 103.138.79.0/24,6762,isp_proxy,IT,SEABONE-NET TELECOM ITALIA SPARKLE S.p.A.
 104.252.13.0/24,6762,isp_proxy,IT,SEABONE-NET TELECOM ITALIA SPARKLE S.p.A.
@@ -7432,7 +7433,6 @@ Prefix,ASN,AddressType,Country,RIPEName
 69.176.93.0/24,7018,isp_proxy,US,"ATT-INTERNET4 - AT&T Enterprises, LLC"
 69.176.94.0/24,7018,isp_proxy,US,"ATT-INTERNET4 - AT&T Enterprises, LLC"
 206.168.142.0/24,7018,isp_proxy,US,"ATT-INTERNET4 - AT&T Enterprises, LLC"
-23.143.156.0/24,7029,isp_proxy,US,WINDSTREAM - Windstream Communications LLC
 23.146.124.0/24,7029,isp_proxy,US,WINDSTREAM - Windstream Communications LLC
 45.45.244.0/22,7029,isp_proxy,US,WINDSTREAM - Windstream Communications LLC
 64.7.244.0/22,7029,isp_proxy,US,WINDSTREAM - Windstream Communications LLC
@@ -7668,6 +7668,7 @@ Prefix,ASN,AddressType,Country,RIPEName
 180.93.161.0/24,7602,isp_proxy,VN,SPT-AS-VN - Sai gon Postel Corporation
 180.93.162.0/24,7602,isp_proxy,VN,SPT-AS-VN - Sai gon Postel Corporation
 202.57.176.0/22,7654,isp_proxy,TH,"ISSP-AS-AP - Internet Solution & Service Provider Co., Ltd."
+161.77.0.0/16,7849,isp_proxy,US,APC-CC - RingSquared CC
 9.175.64.0/18,7843,isp_proxy,US,TWC-7843-BB - Charter Communications LLC
 9.175.128.0/17,7843,isp_proxy,US,TWC-7843-BB - Charter Communications LLC
 9.233.0.0/19,7843,isp_proxy,US,TWC-7843-BB - Charter Communications LLC
@@ -7703,7 +7704,6 @@ Prefix,ASN,AddressType,Country,RIPEName
 173.209.24.0/23,7843,isp_proxy,US,TWC-7843-BB - Charter Communications LLC
 173.209.30.0/23,7843,isp_proxy,US,TWC-7843-BB - Charter Communications LLC
 216.65.128.0/19,7843,isp_proxy,US,TWC-7843-BB - Charter Communications LLC
-161.77.0.0/16,7849,isp_proxy,US,APC-CC - RingSquared CC
 48.44.1.0/24,7922,isp_proxy,US,"COMCAST-7922 - Comcast Cable Communications, LLC"
 48.44.2.0/24,7922,isp_proxy,US,"COMCAST-7922 - Comcast Cable Communications, LLC"
 48.44.4.0/24,7922,isp_proxy,US,"COMCAST-7922 - Comcast Cable Communications, LLC"
@@ -8183,7 +8183,6 @@ Prefix,ASN,AddressType,Country,RIPEName
 188.208.126.0/23,8926,isp_proxy,MD,MOLDTELECOM-AS Moldtelecom SA
 82.158.180.0/22,9137,isp_proxy,IT,ASN-UNO Uno Communications SpA
 103.145.107.0/24,9232,isp_proxy,HK,NTTE-AS - Ntte Global Network (Brand Name)
-103.71.95.0/24,9299,isp_proxy,PH,IPG-AS-AP - Philippine Long Distance Telephone Company
 16.5.60.0/24,9318,isp_proxy,KR,SKB-AS-KR - SK Broadband Co Ltd
 23.27.1.0/24,9318,isp_proxy,KR,SKB-AS-KR - SK Broadband Co Ltd
 45.45.209.0/24,9318,isp_proxy,KR,SKB-AS-KR - SK Broadband Co Ltd
@@ -8229,12 +8228,11 @@ Prefix,ASN,AddressType,Country,RIPEName
 209.178.234.0/24,9318,isp_proxy,KR,SKB-AS-KR - SK Broadband Co Ltd
 212.74.35.0/24,9318,isp_proxy,KR,SKB-AS-KR - SK Broadband Co Ltd
 222.167.213.0/24,9318,isp_proxy,KR,SKB-AS-KR - SK Broadband Co Ltd
+103.71.95.0/24,9299,isp_proxy,PH,IPG-AS-AP - Philippine Long Distance Telephone Company
 2.216.204.0/22,9304,isp_proxy,HK,HUTCHISON-AS-AP - HGC Global Communications Limited
 5.100.230.0/24,9304,isp_proxy,HK,HUTCHISON-AS-AP - HGC Global Communications Limited
-9.151.32.0/20,9304,isp_proxy,HK,HUTCHISON-AS-AP - HGC Global Communications Limited
 9.151.224.0/21,9304,isp_proxy,HK,HUTCHISON-AS-AP - HGC Global Communications Limited
 9.232.64.0/21,9304,isp_proxy,HK,HUTCHISON-AS-AP - HGC Global Communications Limited
-9.237.80.0/20,9304,isp_proxy,HK,HUTCHISON-AS-AP - HGC Global Communications Limited
 9.249.48.0/20,9304,isp_proxy,HK,HUTCHISON-AS-AP - HGC Global Communications Limited
 13.141.58.0/23,9304,isp_proxy,HK,HUTCHISON-AS-AP - HGC Global Communications Limited
 13.141.114.0/23,9304,isp_proxy,HK,HUTCHISON-AS-AP - HGC Global Communications Limited
@@ -9962,11 +9960,14 @@ Prefix,ASN,AddressType,Country,RIPEName
 82.26.203.0/24,12741,isp_proxy,PL,AS-NETIA Netia SA
 82.29.47.0/24,12741,isp_proxy,PL,AS-NETIA Netia SA
 85.232.190.0/24,12741,isp_proxy,PL,AS-NETIA Netia SA
+87.83.8.0/23,12741,isp_proxy,PL,AS-NETIA Netia SA
+87.86.102.0/23,12741,isp_proxy,PL,AS-NETIA Netia SA
 87.192.84.0/24,12741,isp_proxy,PL,AS-NETIA Netia SA
 87.232.196.0/23,12741,isp_proxy,PL,AS-NETIA Netia SA
 87.232.199.0/24,12741,isp_proxy,PL,AS-NETIA Netia SA
 91.124.152.0/21,12741,isp_proxy,PL,AS-NETIA Netia SA
 94.193.40.0/22,12741,isp_proxy,PL,AS-NETIA Netia SA
+94.231.232.0/22,12741,isp_proxy,PL,AS-NETIA Netia SA
 95.135.148.0/22,12741,isp_proxy,PL,AS-NETIA Netia SA
 95.135.184.0/22,12741,isp_proxy,PL,AS-NETIA Netia SA
 95.135.212.0/22,12741,isp_proxy,PL,AS-NETIA Netia SA
@@ -10009,7 +10010,6 @@ Prefix,ASN,AddressType,Country,RIPEName
 192.177.70.0/24,12741,isp_proxy,PL,AS-NETIA Netia SA
 205.188.220.0/22,12741,isp_proxy,PL,AS-NETIA Netia SA
 151.242.28.0/24,13122,isp_proxy,IM,MANX-AS Manx Telecom Trading Ltd
-91.246.43.0/24,13347,isp_proxy,US,MIDWEST-CABLE - Midwest Cable
 170.205.4.0/22,13347,isp_proxy,US,MIDWEST-CABLE - Midwest Cable
 213.177.174.0/24,13347,isp_proxy,US,MIDWEST-CABLE - Midwest Cable
 79.180.244.0/22,13536,isp_proxy,US,"FLASN-13536 - FirstLight Networks, LLC"
@@ -10484,17 +10484,10 @@ Prefix,ASN,AddressType,Country,RIPEName
 216.46.92.0/22,20115,isp_proxy,US,CHARTER-20115 - Charter Communications LLC
 216.254.8.0/21,20115,isp_proxy,US,CHARTER-20115 - Charter Communications LLC
 216.254.80.0/21,20115,isp_proxy,US,CHARTER-20115 - Charter Communications LLC
-51.146.73.0/24,20712,isp_proxy,GB,AS20712 Andrews & Arnold Ltd
 87.232.230.0/24,20712,isp_proxy,GB,AS20712 Andrews & Arnold Ltd
-94.116.32.0/22,20712,isp_proxy,GB,AS20712 Andrews & Arnold Ltd
 188.220.10.0/24,20712,isp_proxy,GB,AS20712 Andrews & Arnold Ltd
-188.220.192.0/24,20712,isp_proxy,GB,AS20712 Andrews & Arnold Ltd
-188.220.206.0/24,20712,isp_proxy,GB,AS20712 Andrews & Arnold Ltd
-188.220.217.0/24,20712,isp_proxy,GB,AS20712 Andrews & Arnold Ltd
 188.221.11.0/24,20712,isp_proxy,GB,AS20712 Andrews & Arnold Ltd
 188.221.23.0/24,20712,isp_proxy,GB,AS20712 Andrews & Arnold Ltd
-188.221.98.0/24,20712,isp_proxy,GB,AS20712 Andrews & Arnold Ltd
-188.221.189.0/24,20712,isp_proxy,GB,AS20712 Andrews & Arnold Ltd
 31.56.145.0/24,20853,isp_proxy,PL,ETOP-AS eTOP sp. z o.o.
 45.145.217.0/24,20853,isp_proxy,PL,ETOP-AS eTOP sp. z o.o.
 46.203.196.0/24,20853,isp_proxy,PL,ETOP-AS eTOP sp. z o.o.
@@ -10689,8 +10682,6 @@ Prefix,ASN,AddressType,Country,RIPEName
 45.43.25.0/24,22773,isp_proxy,US,"ASN-CXA-ALL-CCI-22773-RDC - Cox Communications, LLC"
 45.62.164.0/24,22773,isp_proxy,US,"ASN-CXA-ALL-CCI-22773-RDC - Cox Communications, LLC"
 45.94.132.0/22,22773,isp_proxy,US,"ASN-CXA-ALL-CCI-22773-RDC - Cox Communications, LLC"
-45.139.68.0/23,22773,isp_proxy,US,"ASN-CXA-ALL-CCI-22773-RDC - Cox Communications, LLC"
-45.150.80.0/23,22773,isp_proxy,US,"ASN-CXA-ALL-CCI-22773-RDC - Cox Communications, LLC"
 45.196.116.0/22,22773,isp_proxy,US,"ASN-CXA-ALL-CCI-22773-RDC - Cox Communications, LLC"
 45.196.128.0/20,22773,isp_proxy,US,"ASN-CXA-ALL-CCI-22773-RDC - Cox Communications, LLC"
 45.207.31.0/24,22773,isp_proxy,US,"ASN-CXA-ALL-CCI-22773-RDC - Cox Communications, LLC"
@@ -11082,8 +11073,6 @@ Prefix,ASN,AddressType,Country,RIPEName
 157.5.48.0/21,22773,isp_proxy,US,"ASN-CXA-ALL-CCI-22773-RDC - Cox Communications, LLC"
 157.254.13.0/24,22773,isp_proxy,US,"ASN-CXA-ALL-CCI-22773-RDC - Cox Communications, LLC"
 157.254.34.0/23,22773,isp_proxy,US,"ASN-CXA-ALL-CCI-22773-RDC - Cox Communications, LLC"
-157.254.176.0/23,22773,isp_proxy,US,"ASN-CXA-ALL-CCI-22773-RDC - Cox Communications, LLC"
-157.254.254.0/23,22773,isp_proxy,US,"ASN-CXA-ALL-CCI-22773-RDC - Cox Communications, LLC"
 159.197.128.0/18,22773,isp_proxy,US,"ASN-CXA-ALL-CCI-22773-RDC - Cox Communications, LLC"
 159.197.192.0/19,22773,isp_proxy,US,"ASN-CXA-ALL-CCI-22773-RDC - Cox Communications, LLC"
 161.114.5.0/24,22773,isp_proxy,US,"ASN-CXA-ALL-CCI-22773-RDC - Cox Communications, LLC"
@@ -11256,7 +11245,6 @@ Prefix,ASN,AddressType,Country,RIPEName
 172.252.242.0/23,22773,isp_proxy,US,"ASN-CXA-ALL-CCI-22773-RDC - Cox Communications, LLC"
 172.252.244.0/24,22773,isp_proxy,US,"ASN-CXA-ALL-CCI-22773-RDC - Cox Communications, LLC"
 172.252.246.0/23,22773,isp_proxy,US,"ASN-CXA-ALL-CCI-22773-RDC - Cox Communications, LLC"
-175.29.4.0/22,22773,isp_proxy,US,"ASN-CXA-ALL-CCI-22773-RDC - Cox Communications, LLC"
 175.110.68.0/22,22773,isp_proxy,US,"ASN-CXA-ALL-CCI-22773-RDC - Cox Communications, LLC"
 175.110.92.0/22,22773,isp_proxy,US,"ASN-CXA-ALL-CCI-22773-RDC - Cox Communications, LLC"
 178.93.48.0/22,22773,isp_proxy,US,"ASN-CXA-ALL-CCI-22773-RDC - Cox Communications, LLC"
@@ -11702,8 +11690,6 @@ Prefix,ASN,AddressType,Country,RIPEName
 216.122.124.0/22,33490,isp_proxy,US,"COMCAST-33490 - Comcast Cable Communications, LLC"
 216.246.30.0/24,33490,isp_proxy,US,"COMCAST-33490 - Comcast Cable Communications, LLC"
 216.246.122.0/24,33490,isp_proxy,US,"COMCAST-33490 - Comcast Cable Communications, LLC"
-64.50.168.0/21,33652,isp_proxy,US,"CMCS - Comcast Cable Communications, LLC"
-64.130.16.0/20,33652,isp_proxy,US,"CMCS - Comcast Cable Communications, LLC"
 5.182.186.0/24,33651,isp_proxy,US,"CMCS - Comcast Cable Communications, LLC"
 5.182.193.0/24,33651,isp_proxy,US,"CMCS - Comcast Cable Communications, LLC"
 5.182.194.0/23,33651,isp_proxy,US,"CMCS - Comcast Cable Communications, LLC"
@@ -11745,6 +11731,8 @@ Prefix,ASN,AddressType,Country,RIPEName
 198.145.106.0/24,33651,isp_proxy,US,"CMCS - Comcast Cable Communications, LLC"
 209.222.242.0/23,33651,isp_proxy,US,"CMCS - Comcast Cable Communications, LLC"
 216.170.120.0/24,33651,isp_proxy,US,"CMCS - Comcast Cable Communications, LLC"
+64.50.168.0/21,33652,isp_proxy,US,"CMCS - Comcast Cable Communications, LLC"
+64.130.16.0/20,33652,isp_proxy,US,"CMCS - Comcast Cable Communications, LLC"
 9.142.0.0/19,33659,isp_proxy,US,"CMCS - Comcast Cable Communications, LLC"
 31.132.54.0/23,33659,isp_proxy,US,"CMCS - Comcast Cable Communications, LLC"
 45.58.208.0/24,33659,isp_proxy,US,"CMCS - Comcast Cable Communications, LLC"
@@ -12000,7 +11988,9 @@ Prefix,ASN,AddressType,Country,RIPEName
 84.37.44.0/23,43180,isp_proxy,SC,TRUNKNETWORKS-AS Trunk Networks LTD
 93.152.97.0/24,43180,isp_proxy,SC,TRUNKNETWORKS-AS Trunk Networks LTD
 135.196.171.0/24,43180,isp_proxy,SC,TRUNKNETWORKS-AS Trunk Networks LTD
-140.235.166.0/24,45691,isp_proxy,JP,DODO-CORE - DODO K.K.
+140.235.164.0/24,45691,isp_proxy,JP,DODO-CORE - DODO K.K.
+140.235.166.0/23,45691,isp_proxy,JP,DODO-CORE - DODO K.K.
+155.103.163.0/24,45691,isp_proxy,JP,DODO-CORE - DODO K.K.
 163.227.181.0/24,45691,isp_proxy,JP,DODO-CORE - DODO K.K.
 160.22.2.0/23,45899,isp_proxy,VN,VNPT-AS-VN - VNPT Corp
 169.128.104.0/22,46176,isp_proxy,US,JIUCLOUD - JiuCloud Networks LLC
@@ -12239,7 +12229,6 @@ Prefix,ASN,AddressType,Country,RIPEName
 91.236.216.0/22,47967,isp_proxy,US,Pro-Marketing-Central-LLC Pro Marketing Central LLC
 103.52.8.0/22,47967,isp_proxy,US,Pro-Marketing-Central-LLC Pro Marketing Central LLC
 212.135.120.0/24,48266,isp_proxy,GB,Catixs Catixs Ltd
-212.135.122.0/24,48266,isp_proxy,GB,Catixs Catixs Ltd
 212.135.127.0/24,48266,isp_proxy,GB,Catixs Catixs Ltd
 31.58.227.0/24,48529,isp_proxy,GB,quantumbeam Quantumbeam Communications Limited
 43.230.53.0/24,48529,isp_proxy,GB,quantumbeam Quantumbeam Communications Limited
@@ -12484,7 +12473,6 @@ Prefix,ASN,AddressType,Country,RIPEName
 38.30.193.0/24,55201,isp_proxy,US,SKYQUANTUM-INTERNET-SERVICE - SkyQuantum Internet Service
 38.30.194.0/23,55201,isp_proxy,US,SKYQUANTUM-INTERNET-SERVICE - SkyQuantum Internet Service
 64.74.124.0/23,55201,isp_proxy,US,SKYQUANTUM-INTERNET-SERVICE - SkyQuantum Internet Service
-82.47.218.0/24,55201,isp_proxy,US,SKYQUANTUM-INTERNET-SERVICE - SkyQuantum Internet Service
 82.47.229.0/24,55201,isp_proxy,US,SKYQUANTUM-INTERNET-SERVICE - SkyQuantum Internet Service
 82.47.231.0/24,55201,isp_proxy,US,SKYQUANTUM-INTERNET-SERVICE - SkyQuantum Internet Service
 96.62.4.0/23,55201,isp_proxy,US,SKYQUANTUM-INTERNET-SERVICE - SkyQuantum Internet Service
@@ -12507,7 +12495,6 @@ Prefix,ASN,AddressType,Country,RIPEName
 149.40.94.0/23,55201,isp_proxy,US,SKYQUANTUM-INTERNET-SERVICE - SkyQuantum Internet Service
 149.51.64.0/19,55201,isp_proxy,US,SKYQUANTUM-INTERNET-SERVICE - SkyQuantum Internet Service
 149.51.124.0/24,55201,isp_proxy,US,SKYQUANTUM-INTERNET-SERVICE - SkyQuantum Internet Service
-149.52.0.0/17,55201,isp_proxy,US,SKYQUANTUM-INTERNET-SERVICE - SkyQuantum Internet Service
 149.87.128.0/21,55201,isp_proxy,US,SKYQUANTUM-INTERNET-SERVICE - SkyQuantum Internet Service
 149.87.136.0/23,55201,isp_proxy,US,SKYQUANTUM-INTERNET-SERVICE - SkyQuantum Internet Service
 149.87.149.0/24,55201,isp_proxy,US,SKYQUANTUM-INTERNET-SERVICE - SkyQuantum Internet Service
@@ -12523,7 +12510,6 @@ Prefix,ASN,AddressType,Country,RIPEName
 149.87.186.0/23,55201,isp_proxy,US,SKYQUANTUM-INTERNET-SERVICE - SkyQuantum Internet Service
 149.88.211.0/24,55201,isp_proxy,US,SKYQUANTUM-INTERNET-SERVICE - SkyQuantum Internet Service
 149.88.218.0/24,55201,isp_proxy,US,SKYQUANTUM-INTERNET-SERVICE - SkyQuantum Internet Service
-149.119.32.0/19,55201,isp_proxy,US,SKYQUANTUM-INTERNET-SERVICE - SkyQuantum Internet Service
 153.76.120.0/24,55201,isp_proxy,US,SKYQUANTUM-INTERNET-SERVICE - SkyQuantum Internet Service
 185.4.221.0/24,55201,isp_proxy,US,SKYQUANTUM-INTERNET-SERVICE - SkyQuantum Internet Service
 186.196.0.0/21,55201,isp_proxy,US,SKYQUANTUM-INTERNET-SERVICE - SkyQuantum Internet Service
@@ -12859,7 +12845,6 @@ Prefix,ASN,AddressType,Country,RIPEName
 216.173.84.0/24,133944,isp_proxy,LT,"Trafficforce-Internet-Services trafficforce, UAB"
 216.173.103.0/24,133944,isp_proxy,LT,"Trafficforce-Internet-Services trafficforce, UAB"
 216.173.109.0/24,133944,isp_proxy,LT,"Trafficforce-Internet-Services trafficforce, UAB"
-178.95.120.0/24,134292,isp_proxy,IN,LIMRA-AS-IN - Limrafiber Mvc Info Pvt Ltd
 156.0.92.0/22,134823,isp_proxy,TW,"SDCL-AS-AP - Sky Digital Co., Ltd."
 193.42.41.0/24,134823,isp_proxy,TW,"SDCL-AS-AP - Sky Digital Co., Ltd."
 211.167.32.0/22,134823,isp_proxy,TW,"SDCL-AS-AP - Sky Digital Co., Ltd."
@@ -12989,7 +12974,6 @@ Prefix,ASN,AddressType,Country,RIPEName
 37.128.250.0/24,152179,isp_proxy,HK,GCNL-AS-AP - GLOBAL COMMUNICATION NETWORK LIMITED
 38.179.64.0/21,152179,isp_proxy,HK,GCNL-AS-AP - GLOBAL COMMUNICATION NETWORK LIMITED
 38.179.73.0/24,152179,isp_proxy,HK,GCNL-AS-AP - GLOBAL COMMUNICATION NETWORK LIMITED
-38.182.108.0/24,152179,isp_proxy,HK,GCNL-AS-AP - GLOBAL COMMUNICATION NETWORK LIMITED
 38.182.116.0/22,152179,isp_proxy,HK,GCNL-AS-AP - GLOBAL COMMUNICATION NETWORK LIMITED
 38.182.122.0/24,152179,isp_proxy,HK,GCNL-AS-AP - GLOBAL COMMUNICATION NETWORK LIMITED
 38.246.128.0/22,152179,isp_proxy,HK,GCNL-AS-AP - GLOBAL COMMUNICATION NETWORK LIMITED
@@ -13001,6 +12985,7 @@ Prefix,ASN,AddressType,Country,RIPEName
 72.245.187.0/24,152179,isp_proxy,HK,GCNL-AS-AP - GLOBAL COMMUNICATION NETWORK LIMITED
 79.180.196.0/23,152179,isp_proxy,HK,GCNL-AS-AP - GLOBAL COMMUNICATION NETWORK LIMITED
 79.182.166.0/23,152179,isp_proxy,HK,GCNL-AS-AP - GLOBAL COMMUNICATION NETWORK LIMITED
+82.21.80.0/23,152179,isp_proxy,HK,GCNL-AS-AP - GLOBAL COMMUNICATION NETWORK LIMITED
 82.21.149.0/24,152179,isp_proxy,HK,GCNL-AS-AP - GLOBAL COMMUNICATION NETWORK LIMITED
 82.22.152.0/23,152179,isp_proxy,HK,GCNL-AS-AP - GLOBAL COMMUNICATION NETWORK LIMITED
 82.24.116.0/23,152179,isp_proxy,HK,GCNL-AS-AP - GLOBAL COMMUNICATION NETWORK LIMITED
@@ -13055,7 +13040,6 @@ Prefix,ASN,AddressType,Country,RIPEName
 153.52.64.0/24,152179,isp_proxy,HK,GCNL-AS-AP - GLOBAL COMMUNICATION NETWORK LIMITED
 154.91.201.0/24,152179,isp_proxy,HK,GCNL-AS-AP - GLOBAL COMMUNICATION NETWORK LIMITED
 155.117.86.0/24,152179,isp_proxy,HK,GCNL-AS-AP - GLOBAL COMMUNICATION NETWORK LIMITED
-160.187.100.0/24,152179,isp_proxy,HK,GCNL-AS-AP - GLOBAL COMMUNICATION NETWORK LIMITED
 162.141.153.0/24,152179,isp_proxy,HK,GCNL-AS-AP - GLOBAL COMMUNICATION NETWORK LIMITED
 163.61.199.0/24,152179,isp_proxy,HK,GCNL-AS-AP - GLOBAL COMMUNICATION NETWORK LIMITED
 165.49.73.0/24,152179,isp_proxy,HK,GCNL-AS-AP - GLOBAL COMMUNICATION NETWORK LIMITED
@@ -13090,21 +13074,17 @@ Prefix,ASN,AddressType,Country,RIPEName
 204.141.206.0/23,152179,isp_proxy,HK,GCNL-AS-AP - GLOBAL COMMUNICATION NETWORK LIMITED
 209.227.61.0/24,152179,isp_proxy,HK,GCNL-AS-AP - GLOBAL COMMUNICATION NETWORK LIMITED
 209.227.63.0/24,152179,isp_proxy,HK,GCNL-AS-AP - GLOBAL COMMUNICATION NETWORK LIMITED
-209.227.66.0/24,152179,isp_proxy,HK,GCNL-AS-AP - GLOBAL COMMUNICATION NETWORK LIMITED
 216.132.125.0/24,152179,isp_proxy,HK,GCNL-AS-AP - GLOBAL COMMUNICATION NETWORK LIMITED
 216.132.226.0/24,152179,isp_proxy,HK,GCNL-AS-AP - GLOBAL COMMUNICATION NETWORK LIMITED
 217.216.167.0/24,152179,isp_proxy,HK,GCNL-AS-AP - GLOBAL COMMUNICATION NETWORK LIMITED
 218.33.84.0/22,152179,isp_proxy,HK,GCNL-AS-AP - GLOBAL COMMUNICATION NETWORK LIMITED
 218.33.88.0/22,152179,isp_proxy,HK,GCNL-AS-AP - GLOBAL COMMUNICATION NETWORK LIMITED
+223.26.4.0/24,152179,isp_proxy,HK,GCNL-AS-AP - GLOBAL COMMUNICATION NETWORK LIMITED
 151.247.41.0/24,152320,isp_proxy,HK,"GOALNOW-AS-AP - GOALNOW NETWORK TECHNOLOGY CO., LIMITED"
-31.56.115.0/24,152606,isp_proxy,BD,LINK4COMMUNICATION-AS-AP - LINK4 COMMUNICATION
-31.56.157.0/24,152606,isp_proxy,BD,LINK4COMMUNICATION-AS-AP - LINK4 COMMUNICATION
-31.56.210.0/24,152606,isp_proxy,BD,LINK4COMMUNICATION-AS-AP - LINK4 COMMUNICATION
 95.135.106.0/24,152606,isp_proxy,BD,LINK4COMMUNICATION-AS-AP - LINK4 COMMUNICATION
 109.110.179.0/24,152606,isp_proxy,BD,LINK4COMMUNICATION-AS-AP - LINK4 COMMUNICATION
 143.20.252.0/24,152606,isp_proxy,BD,LINK4COMMUNICATION-AS-AP - LINK4 COMMUNICATION
 143.20.254.0/24,152606,isp_proxy,BD,LINK4COMMUNICATION-AS-AP - LINK4 COMMUNICATION
-151.241.250.0/24,152606,isp_proxy,BD,LINK4COMMUNICATION-AS-AP - LINK4 COMMUNICATION
 45.62.175.0/24,152726,isp_proxy,BD,DREAMENGINEERING-AS-AP - Dream Engineering
 45.90.19.0/24,152726,isp_proxy,BD,DREAMENGINEERING-AS-AP - Dream Engineering
 74.1.130.0/24,152726,isp_proxy,BD,DREAMENGINEERING-AS-AP - Dream Engineering
@@ -13237,7 +13217,6 @@ Prefix,ASN,AddressType,Country,RIPEName
 109.176.28.0/24,199614,isp_proxy,GB,FICITY-AS-01 Fiberocity Ltd
 194.58.61.0/24,199614,isp_proxy,GB,FICITY-AS-01 Fiberocity Ltd
 194.87.171.0/24,199614,isp_proxy,GB,FICITY-AS-01 Fiberocity Ltd
-45.43.86.0/24,199741,isp_proxy,GB,TRANSITX-BYOIP-Customers TransitX Ltd
 23.26.249.0/24,199737,isp_proxy,LT,Nerijus-Kriauciunas Nerijus Kriauciunas
 45.154.107.0/24,199737,isp_proxy,LT,Nerijus-Kriauciunas Nerijus Kriauciunas
 72.14.143.0/24,199737,isp_proxy,LT,Nerijus-Kriauciunas Nerijus Kriauciunas
@@ -13251,6 +13230,7 @@ Prefix,ASN,AddressType,Country,RIPEName
 151.244.106.0/24,199737,isp_proxy,LT,Nerijus-Kriauciunas Nerijus Kriauciunas
 181.214.155.0/24,199737,isp_proxy,LT,Nerijus-Kriauciunas Nerijus Kriauciunas
 216.185.43.0/24,199737,isp_proxy,LT,Nerijus-Kriauciunas Nerijus Kriauciunas
+45.43.86.0/24,199741,isp_proxy,GB,TRANSITX-BYOIP-Customers TransitX Ltd
 45.3.32.0/20,200373,isp_proxy,DE,Drei-K-Tech-GmbH 3xK Tech GmbH
 45.3.48.0/21,200373,isp_proxy,DE,Drei-K-Tech-GmbH 3xK Tech GmbH
 45.3.62.0/24,200373,isp_proxy,DE,Drei-K-Tech-GmbH 3xK Tech GmbH
@@ -13552,6 +13532,7 @@ Prefix,ASN,AddressType,Country,RIPEName
 193.8.202.0/24,207550,isp_proxy,HK,OCLAYER OCLAYER LIMITED
 194.39.142.0/24,207550,isp_proxy,HK,OCLAYER OCLAYER LIMITED
 194.39.174.0/24,207550,isp_proxy,HK,OCLAYER OCLAYER LIMITED
+194.233.248.0/22,207550,isp_proxy,HK,OCLAYER OCLAYER LIMITED
 199.237.83.0/24,207550,isp_proxy,HK,OCLAYER OCLAYER LIMITED
 199.237.85.0/24,207550,isp_proxy,HK,OCLAYER OCLAYER LIMITED
 199.237.86.0/23,207550,isp_proxy,HK,OCLAYER OCLAYER LIMITED
@@ -13698,6 +13679,93 @@ Prefix,ASN,AddressType,Country,RIPEName
 212.52.2.0/24,211415,isp_proxy,LT,"Internet-4 Karolio IT paslaugos, UAB"
 213.218.242.0/24,211415,isp_proxy,LT,"Internet-4 Karolio IT paslaugos, UAB"
 217.119.140.0/24,211415,isp_proxy,LT,"Internet-4 Karolio IT paslaugos, UAB"
+23.26.52.0/24,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
+23.26.234.0/24,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
+31.56.198.0/24,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
+31.57.94.0/24,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
+31.57.123.0/24,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
+31.58.64.0/24,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
+37.44.212.0/24,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
+37.252.28.0/24,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
+45.80.49.0/24,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
+45.81.59.0/24,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
+45.85.92.0/24,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
+45.86.52.0/22,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
+45.94.237.0/24,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
+45.114.191.0/24,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
+45.133.56.0/22,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
+46.34.56.0/23,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
+64.40.148.0/24,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
+64.69.96.0/24,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
+64.204.136.0/24,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
+67.210.100.0/24,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
+67.210.107.0/24,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
+79.99.149.0/24,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
+82.153.1.0/24,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
+82.206.19.0/24,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
+85.208.124.0/22,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
+88.80.143.0/24,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
+88.209.253.0/24,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
+89.116.92.0/24,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
+91.132.12.0/24,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
+91.188.252.0/24,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
+91.202.209.0/24,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
+92.113.62.0/24,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
+95.135.196.0/24,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
+104.206.18.0/24,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
+108.165.34.0/24,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
+108.165.200.0/24,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
+109.110.165.0/24,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
+109.110.166.0/24,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
+109.176.193.0/24,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
+109.176.212.0/24,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
+139.28.173.0/24,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
+139.28.175.0/24,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
+140.150.153.0/24,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
+140.233.185.0/24,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
+141.98.58.0/24,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
+143.20.212.0/24,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
+150.241.231.0/24,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
+151.242.138.0/24,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
+151.244.77.0/24,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
+151.244.84.0/24,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
+151.245.79.0/24,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
+151.245.84.0/24,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
+163.5.113.0/24,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
+166.0.149.0/24,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
+171.22.222.0/23,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
+178.93.55.0/24,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
+178.95.163.0/24,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
+181.41.209.0/24,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
+181.214.172.0/24,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
+181.215.24.0/24,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
+181.215.54.0/24,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
+185.20.255.0/24,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
+185.169.228.0/22,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
+185.180.147.0/24,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
+185.205.223.0/24,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
+185.226.107.0/24,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
+185.242.110.0/23,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
+187.55.32.0/24,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
+188.244.113.0/24,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
+191.96.2.0/24,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
+191.101.143.0/24,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
+191.101.248.0/24,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
+193.37.220.0/22,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
+193.108.102.0/24,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
+193.238.85.0/24,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
+193.242.117.0/24,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
+194.31.181.0/24,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
+194.31.182.0/24,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
+194.113.222.0/24,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
+194.121.51.0/24,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
+194.124.200.0/24,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
+199.182.170.0/24,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
+200.138.24.0/24,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
+205.233.201.0/24,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
+206.206.81.0/24,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
+209.137.184.0/24,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
+216.247.107.0/24,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
 5.183.196.0/22,211440,isp_proxy,LT,"Internet-5 Karolio IT paslaugos, UAB"
 23.230.250.0/23,211440,isp_proxy,LT,"Internet-5 Karolio IT paslaugos, UAB"
 45.8.216.0/24,211440,isp_proxy,LT,"Internet-5 Karolio IT paslaugos, UAB"
@@ -13807,96 +13875,13 @@ Prefix,ASN,AddressType,Country,RIPEName
 216.97.224.0/24,211440,isp_proxy,LT,"Internet-5 Karolio IT paslaugos, UAB"
 216.227.220.0/24,211440,isp_proxy,LT,"Internet-5 Karolio IT paslaugos, UAB"
 223.27.113.0/24,211440,isp_proxy,LT,"Internet-5 Karolio IT paslaugos, UAB"
-23.26.52.0/24,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
-23.26.234.0/24,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
-31.56.198.0/24,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
-31.57.94.0/24,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
-31.57.123.0/24,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
-31.58.64.0/24,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
-37.44.212.0/24,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
-37.252.28.0/24,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
-45.80.49.0/24,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
-45.81.59.0/24,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
-45.85.92.0/24,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
-45.86.52.0/22,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
-45.94.237.0/24,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
-45.114.191.0/24,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
-45.133.56.0/22,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
-46.34.56.0/23,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
-64.40.148.0/24,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
-64.69.96.0/24,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
-64.204.136.0/24,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
-67.210.100.0/24,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
-67.210.107.0/24,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
-79.99.149.0/24,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
-82.153.1.0/24,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
-82.206.19.0/24,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
-85.208.124.0/22,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
-88.80.143.0/24,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
-88.209.253.0/24,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
-89.116.92.0/24,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
-91.132.12.0/24,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
-91.188.252.0/24,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
-91.202.209.0/24,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
-92.113.62.0/24,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
-95.135.196.0/24,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
-104.206.18.0/24,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
-108.165.34.0/24,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
-108.165.200.0/24,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
-109.110.165.0/24,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
-109.110.166.0/24,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
-109.176.212.0/24,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
-139.28.173.0/24,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
-139.28.175.0/24,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
-140.150.153.0/24,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
-140.233.185.0/24,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
-141.98.58.0/24,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
-143.20.212.0/24,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
-150.241.231.0/24,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
-151.242.138.0/24,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
-151.244.77.0/24,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
-151.244.84.0/24,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
-151.245.79.0/24,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
-151.245.84.0/24,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
-163.5.113.0/24,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
-166.0.149.0/24,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
-171.22.222.0/23,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
-181.41.209.0/24,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
-181.214.172.0/24,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
-181.215.24.0/24,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
-181.215.54.0/24,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
-185.20.255.0/24,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
-185.169.228.0/22,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
-185.180.147.0/24,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
-185.205.223.0/24,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
-185.226.107.0/24,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
-185.242.110.0/23,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
-187.55.32.0/24,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
-188.244.113.0/24,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
-191.96.2.0/24,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
-191.101.143.0/24,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
-191.101.248.0/24,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
-193.37.220.0/22,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
-193.108.102.0/24,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
-193.238.85.0/24,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
-193.242.117.0/24,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
-194.31.181.0/24,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
-194.31.182.0/24,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
-194.113.222.0/24,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
-194.121.51.0/24,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
-194.124.200.0/24,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
-199.182.170.0/24,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
-200.138.24.0/24,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
-205.233.201.0/24,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
-206.206.81.0/24,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
-209.137.184.0/24,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
-216.247.107.0/24,211439,isp_proxy,IE,locotorpi Jurgita Jurgaitiene trading as LOCOTORPI
 169.128.192.0/22,211481,isp_proxy,US,telcomllc Telcom LLC
 45.194.74.0/24,211682,isp_proxy,TR,NEXT-TELEKOMUNIKASYON NEXT TELEKOMUNIKASYON LIMITED SIRKETI
 2.56.184.0/22,212335,isp_proxy,LT,Internet-2 Simoresta UAB
 2.58.233.0/24,212335,isp_proxy,LT,Internet-2 Simoresta UAB
 5.180.233.0/24,212335,isp_proxy,LT,Internet-2 Simoresta UAB
 31.6.12.0/24,212335,isp_proxy,LT,Internet-2 Simoresta UAB
+31.56.237.0/24,212335,isp_proxy,LT,Internet-2 Simoresta UAB
 31.57.110.0/24,212335,isp_proxy,LT,Internet-2 Simoresta UAB
 31.57.181.0/24,212335,isp_proxy,LT,Internet-2 Simoresta UAB
 31.57.252.0/24,212335,isp_proxy,LT,Internet-2 Simoresta UAB
@@ -13950,6 +13935,7 @@ Prefix,ASN,AddressType,Country,RIPEName
 151.240.83.0/24,212335,isp_proxy,LT,Internet-2 Simoresta UAB
 151.246.0.0/24,212335,isp_proxy,LT,Internet-2 Simoresta UAB
 151.246.2.0/23,212335,isp_proxy,LT,Internet-2 Simoresta UAB
+151.246.16.0/23,212335,isp_proxy,LT,Internet-2 Simoresta UAB
 154.16.46.0/24,212335,isp_proxy,LT,Internet-2 Simoresta UAB
 157.254.249.0/24,212335,isp_proxy,LT,Internet-2 Simoresta UAB
 166.0.131.0/24,212335,isp_proxy,LT,Internet-2 Simoresta UAB
@@ -14234,18 +14220,6 @@ Prefix,ASN,AddressType,Country,RIPEName
 212.60.150.0/24,212669,isp_proxy,LT,"Internet-7 Karolio IT paslaugos, UAB"
 216.75.159.0/24,212669,isp_proxy,LT,"Internet-7 Karolio IT paslaugos, UAB"
 216.185.45.0/24,212669,isp_proxy,LT,"Internet-7 Karolio IT paslaugos, UAB"
-51.146.19.0/24,212683,isp_proxy,GB,OLILO-AS Olilo UK & Ireland Ltd.
-51.241.64.0/24,212683,isp_proxy,GB,OLILO-AS Olilo UK & Ireland Ltd.
-51.241.76.0/24,212683,isp_proxy,GB,OLILO-AS Olilo UK & Ireland Ltd.
-51.241.195.0/24,212683,isp_proxy,GB,OLILO-AS Olilo UK & Ireland Ltd.
-51.241.196.0/23,212683,isp_proxy,GB,OLILO-AS Olilo UK & Ireland Ltd.
-51.241.232.0/23,212683,isp_proxy,GB,OLILO-AS Olilo UK & Ireland Ltd.
-188.220.87.0/24,212683,isp_proxy,GB,OLILO-AS Olilo UK & Ireland Ltd.
-188.221.17.0/24,212683,isp_proxy,GB,OLILO-AS Olilo UK & Ireland Ltd.
-188.221.52.0/24,212683,isp_proxy,GB,OLILO-AS Olilo UK & Ireland Ltd.
-188.221.106.0/24,212683,isp_proxy,GB,OLILO-AS Olilo UK & Ireland Ltd.
-188.221.111.0/24,212683,isp_proxy,GB,OLILO-AS Olilo UK & Ireland Ltd.
-188.221.186.0/24,212683,isp_proxy,GB,OLILO-AS Olilo UK & Ireland Ltd.
 51.194.104.0/22,213476,isp_proxy,LT,LITLINK Litlink UAB
 82.41.140.0/24,213476,isp_proxy,LT,LITLINK Litlink UAB
 82.47.217.0/24,213476,isp_proxy,LT,LITLINK Litlink UAB
@@ -14339,6 +14313,7 @@ Prefix,ASN,AddressType,Country,RIPEName
 154.16.125.0/24,214266,isp_proxy,GB,ZERODESK-LTD ZERODESK LTD
 154.16.255.0/24,214266,isp_proxy,GB,ZERODESK-LTD ZERODESK LTD
 162.141.225.0/24,214266,isp_proxy,GB,ZERODESK-LTD ZERODESK LTD
+187.14.142.0/24,214266,isp_proxy,GB,ZERODESK-LTD ZERODESK LTD
 188.221.80.0/24,214266,isp_proxy,GB,ZERODESK-LTD ZERODESK LTD
 216.116.185.0/24,214266,isp_proxy,GB,ZERODESK-LTD ZERODESK LTD
 23.136.164.0/24,214483,isp_proxy,US,FIBERPOWER-AS FiberPower LLC
@@ -14392,6 +14367,7 @@ Prefix,ASN,AddressType,Country,RIPEName
 95.134.252.0/22,214483,isp_proxy,US,FIBERPOWER-AS FiberPower LLC
 151.243.51.0/24,214483,isp_proxy,US,FIBERPOWER-AS FiberPower LLC
 195.252.176.0/24,214483,isp_proxy,US,FIBERPOWER-AS FiberPower LLC
+45.143.6.0/24,215303,isp_proxy,GB,Qubitbytes Qubitbytes LTD
 2.216.36.0/22,215294,isp_proxy,LT,luminabroadband Lumina broadband UAB
 2.216.40.0/22,215294,isp_proxy,LT,luminabroadband Lumina broadband UAB
 2.216.48.0/21,215294,isp_proxy,LT,luminabroadband Lumina broadband UAB
@@ -14604,9 +14580,8 @@ Prefix,ASN,AddressType,Country,RIPEName
 195.88.213.0/24,215294,isp_proxy,LT,luminabroadband Lumina broadband UAB
 200.165.20.0/22,215294,isp_proxy,LT,luminabroadband Lumina broadband UAB
 212.110.70.0/23,215294,isp_proxy,LT,luminabroadband Lumina broadband UAB
-212.110.74.0/23,215294,isp_proxy,LT,luminabroadband Lumina broadband UAB
+212.110.72.0/22,215294,isp_proxy,LT,luminabroadband Lumina broadband UAB
 213.220.3.0/24,215294,isp_proxy,LT,luminabroadband Lumina broadband UAB
-45.143.6.0/24,215303,isp_proxy,GB,Qubitbytes Qubitbytes LTD
 14.192.50.0/24,215748,isp_proxy,TH,"Westeros Westeros Communications (THAILAND) CO., LTD."
 23.139.84.0/24,215748,isp_proxy,TH,"Westeros Westeros Communications (THAILAND) CO., LTD."
 23.139.92.0/24,215748,isp_proxy,TH,"Westeros Westeros Communications (THAILAND) CO., LTD."
@@ -14702,7 +14677,6 @@ Prefix,ASN,AddressType,Country,RIPEName
 195.222.124.0/23,216050,isp_proxy,LT,lietpark Lietparkas UAB
 195.222.126.0/24,216050,isp_proxy,LT,lietpark Lietparkas UAB
 31.99.207.0/24,216138,isp_proxy,GB,SKYQUANTUM-TELECOM SKYQUANTUM TELECOM LTD.
-45.84.240.0/24,216138,isp_proxy,GB,SKYQUANTUM-TELECOM SKYQUANTUM TELECOM LTD.
 45.86.147.0/24,216138,isp_proxy,GB,SKYQUANTUM-TELECOM SKYQUANTUM TELECOM LTD.
 45.136.37.0/24,216138,isp_proxy,GB,SKYQUANTUM-TELECOM SKYQUANTUM TELECOM LTD.
 45.146.106.0/24,216138,isp_proxy,GB,SKYQUANTUM-TELECOM SKYQUANTUM TELECOM LTD.
@@ -14816,9 +14790,9 @@ Prefix,ASN,AddressType,Country,RIPEName
 194.231.146.0/24,218780,isp_proxy,HK,KINGNIU-LIMITED KINGNIU LIMITED
 194.233.150.0/24,218780,isp_proxy,HK,KINGNIU-LIMITED KINGNIU LIMITED
 216.185.56.0/24,218780,isp_proxy,HK,KINGNIU-LIMITED KINGNIU LIMITED
+67.220.69.0/24,218938,isp_proxy,FI,POTUZHNO-AS Vasili Rytvinski
 46.203.156.0/24,218936,isp_proxy,US,AT-LLC ATLANTIC TELECOM LLC
 46.203.227.0/24,218936,isp_proxy,US,AT-LLC ATLANTIC TELECOM LLC
-67.220.69.0/24,218938,isp_proxy,FI,POTUZHNO-AS Vasili Rytvinski
 2.59.180.0/24,219075,isp_proxy,HK,VSEEK VSEEK LIMITED
 40.27.165.0/24,219075,isp_proxy,HK,VSEEK VSEEK LIMITED
 40.27.167.0/24,219075,isp_proxy,HK,VSEEK VSEEK LIMITED
@@ -14921,7 +14895,6 @@ Prefix,ASN,AddressType,Country,RIPEName
 45.172.156.0/22,268784,isp_proxy,BR,AS268784 - Multi Sistem Telecom LTDA ME
 149.46.0.0/21,272030,isp_proxy,AR,AS272030 - SMARTNET S.R.L.
 189.90.230.0/24,272030,isp_proxy,AR,AS272030 - SMARTNET S.R.L.
-82.27.136.0/23,273824,isp_proxy,DO,AS273824 - NEXERCOM SRL
 45.228.203.0/24,274747,isp_proxy,BR,AS274747 - APOLLO TELECOM - COMUN. MULT. E PROV. DE INT. LTDA
 66.93.184.0/21,393427,isp_proxy,US,WIREDTECH - Wired Tech LLC
 66.253.80.0/22,393427,isp_proxy,US,WIREDTECH - Wired Tech LLC
@@ -15160,7 +15133,6 @@ Prefix,ASN,AddressType,Country,RIPEName
 199.7.151.0/24,400859,isp_proxy,US,EXO-BROADBAND - EXO BROADBAND
 212.189.50.0/24,400951,isp_proxy,US,AKARI-NETWORKS - Akari Networks LLC
 143.20.253.0/24,401560,isp_proxy,US,ONECABLE - OneCable Network LLC
-154.3.59.0/24,401560,isp_proxy,US,ONECABLE - OneCable Network LLC
 23.130.40.0/24,401591,isp_proxy,US,NOVABROADBAND - NovaBroadband LLC
 23.132.84.0/24,401591,isp_proxy,US,NOVABROADBAND - NovaBroadband LLC
 23.135.40.0/24,401591,isp_proxy,US,NOVABROADBAND - NovaBroadband LLC
@@ -15583,10 +15555,10 @@ Prefix,ASN,AddressType,Country,RIPEName
 68.167.192.0/23,402363,isp_proxy,US,AEJ-01 - KEYSTONE NETWORKS COMMUNICATIONS INC
 23.156.212.0/24,402386,isp_proxy,TH,SETTLEDIN - Settledin LLC
 151.246.21.0/24,402498,isp_proxy,US,AS-CN-BYOIP - Compatible Network
-188.220.210.0/24,402510,isp_proxy,US,ESSYSS-NETWORK - Essyss Inc
-212.38.82.0/24,402510,isp_proxy,US,ESSYSS-NETWORK - Essyss Inc
 192.48.147.0/24,402511,isp_proxy,US,XPEER - XPEERS INC
 192.120.197.0/24,402511,isp_proxy,US,XPEER - XPEERS INC
 192.120.198.0/24,402509,isp_proxy,US,NET-BROBAW - Erobaw Inc
+188.220.210.0/24,402510,isp_proxy,US,ESSYSS-NETWORK - Essyss Inc
+212.38.82.0/24,402510,isp_proxy,US,ESSYSS-NETWORK - Essyss Inc
 68.164.90.0/23,402898,isp_proxy,US,PPFLIGHT - PPFlight Digital LLC
 66.93.130.0/24,402904,isp_proxy,US,PVSSL - Prime Voyage Suitcase Supply LLC
