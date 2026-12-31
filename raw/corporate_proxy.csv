@@ -3443,6 +3443,7 @@ Prefix,ASN,AddressType,Country,RIPEName
 162.10.39.0/24,55256,corporate_proxy,US,NETSKOPE - Netskope Inc
 162.10.40.0/24,55256,corporate_proxy,US,NETSKOPE - Netskope Inc
 162.10.41.0/24,55256,corporate_proxy,US,NETSKOPE - Netskope Inc
+162.10.44.0/24,55256,corporate_proxy,US,NETSKOPE - Netskope Inc
 162.10.45.0/24,55256,corporate_proxy,US,NETSKOPE - Netskope Inc
 162.10.80.0/24,55256,corporate_proxy,US,NETSKOPE - Netskope Inc
 162.10.81.0/24,55256,corporate_proxy,US,NETSKOPE - Netskope Inc
