@@ -80,10 +80,7 @@ Prefix,ASN,AddressType,Country,RIPEName
 159.117.232.0/22,13150,corporate_proxy,IL,CATON CATO NETWORKS LTD
 159.117.236.0/23,13150,corporate_proxy,IL,CATON CATO NETWORKS LTD
 159.117.239.0/24,13150,corporate_proxy,IL,CATON CATO NETWORKS LTD
-159.117.240.0/21,13150,corporate_proxy,IL,CATON CATO NETWORKS LTD
-159.117.248.0/22,13150,corporate_proxy,IL,CATON CATO NETWORKS LTD
-159.117.252.0/23,13150,corporate_proxy,IL,CATON CATO NETWORKS LTD
-159.117.254.0/24,13150,corporate_proxy,IL,CATON CATO NETWORKS LTD
+159.117.240.0/20,13150,corporate_proxy,IL,CATON CATO NETWORKS LTD
 185.114.120.0/22,13150,corporate_proxy,IL,CATON CATO NETWORKS LTD
 199.27.32.0/20,13150,corporate_proxy,IL,CATON CATO NETWORKS LTD
 199.27.48.0/21,13150,corporate_proxy,IL,CATON CATO NETWORKS LTD
@@ -426,6 +423,8 @@ Prefix,ASN,AddressType,Country,RIPEName
 159.234.98.0/23,31898,corporate_proxy,US,ORACLE-BMC-31898 - Oracle Corporation
 159.234.100.0/22,31898,corporate_proxy,US,ORACLE-BMC-31898 - Oracle Corporation
 159.234.104.0/21,31898,corporate_proxy,US,ORACLE-BMC-31898 - Oracle Corporation
+159.234.112.0/24,31898,corporate_proxy,US,ORACLE-BMC-31898 - Oracle Corporation
+159.234.116.0/23,31898,corporate_proxy,US,ORACLE-BMC-31898 - Oracle Corporation
 176.23.130.0/23,31898,corporate_proxy,US,ORACLE-BMC-31898 - Oracle Corporation
 176.23.132.0/24,31898,corporate_proxy,US,ORACLE-BMC-31898 - Oracle Corporation
 176.23.134.0/24,31898,corporate_proxy,US,ORACLE-BMC-31898 - Oracle Corporation
